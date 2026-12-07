@@ -283,10 +283,14 @@ async function live(){const st=$("livest"),ul=$("livel");st.textContent="Loading
 /* refresh from the hosted edition */
 function renderAll(){renderHead();renderQuiz("ib",D.ib||[]);renderMarkets();renderStocks();fromHash()}
 function loadLatest(manual){const st=$("rstat");if(manual)st.textContent="Checking for the latest edition…";
- const old=window.DAY;window.DAY=undefined;const sc=document.createElement("script");let done=false;
- const fail=()=>{if(done)return;done=true;window.DAY=old;st.textContent=`Couldn't reach the online edition (no internet, or the page isn't live yet). Showing the saved edition of ${D.date||"?"}.`};
- sc.onload=()=>{if(done)return;done=true;const N=window.DAY;if(N&&N.date){const newer=N.date!==D.date;D=N;renderAll();st.textContent=newer?`Updated to the edition of ${D.date}.`:`You're on the latest edition (${D.date}).`}else{window.DAY=old;fail()}};
- sc.onerror=fail;setTimeout(fail,15000);sc.src=BASE+"data.js?t="+Date.now();document.head.appendChild(sc)}
+ const URLS=[BASE+"data.js?t="+Date.now(),"https://cdn.jsdelivr.net/gh/Yash17082002/finance-drills@main/data.js?t="+Date.now()];
+ const old=window.DAY;
+ const tryUrl=i=>{if(i>=URLS.length){window.DAY=old;st.textContent=`Couldn't reach the online edition (no internet, or the page isn't live yet). Showing the saved edition of ${D.date||"?"}.`;return}
+  window.DAY=undefined;const sc=document.createElement("script");let done=false;
+  const next=()=>{if(done)return;done=true;sc.remove();tryUrl(i+1)};
+  sc.onload=()=>{if(done)return;const N=window.DAY;if(!(N&&N.date)){next();return}done=true;const newer=N.date!==D.date;D=N;renderAll();st.textContent=newer?`Updated to the edition of ${D.date}.`:`You're on the latest edition (${D.date}).`};
+  sc.onerror=next;setTimeout(next,12000);sc.src=URLS[i];document.head.appendChild(sc)};
+ tryUrl(0)}
 
 /* events */
 document.addEventListener("click",ev=>{const t=ev.target;
