@@ -232,7 +232,7 @@ function renderHead(){$("d").textContent=D.date||"";$("asof").textContent=D.asof
  let g="";const ys=[150,140,146,120,128,100,108,84,92,70,76,52,60];ys.forEach((y,i)=>{if(!i)return;const x=i*40,up=y<ys[i-1],top=Math.min(y,ys[i-1]),h=Math.abs(y-ys[i-1])+4;g+=`<line x1="${x}" y1="${top-10}" x2="${x}" y2="${top+h+10}" stroke="#666"/><rect x="${x-6}" y="${top}" width="12" height="${h}" fill="${up?'#fff':'#000'}" stroke="#fff" opacity=".8"/>`});$("cs").innerHTML=g}
 
 /* markets tab */
-const cite=t=>esc(t).replace(/\[(\d+)\]/g,(m,n)=>`<sup><a href="#src-${n}">[${n}]</a></sup>`);
+const cite=t=>esc(t).replace(/\*\*([^*]+)\*\*/g,"<b>$1</b>").replace(/\*([^*]+)\*/g,"<i>$1</i>").replace(/\[(\d+)\]/g,(m,n)=>`<sup><a href="#src-${n}">[${n}]</a></sup>`);
 function stepChart(id,data,title,lo,hi){const W=440,H=240,L=46,R=14,T=36,Bm=44,x=i=>L+i*(W-L-R)/Math.max(1,data.length-1),y=v=>T+(hi-v)/(hi-lo)*(H-T-Bm);
  let s=`<text x="12" y="22" fill="#fff" font-family="Garamond,'EB Garamond',Cambria,serif" font-size="18" font-weight="bold">${esc(title)}</text>`;
  for(let v=lo;v<=hi+1e-9;v+=0.5)s+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="#333"/><text x="${L-6}" y="${y(v)+4}" text-anchor="end" fill="#fff" font-size="12" font-family="Georgia,serif">${v.toFixed(1)}</text>`;
