@@ -1,9 +1,9 @@
 /* Daily content for the Finance Drills page. */
 window.DAY = {
- "date": "Wednesday, 9 December 2026",
+ "date": "Thursday, 10 December 2026",
  "ticker": [
-  "Nifty 25,935 · Sensex 84,407 (Tue close)",
-  "S&P 500 7,257 (+0.5%) · Nasdaq 24,026 (+0.8%) · Repo 6.00% · USD/INR 92.54"
+  "Nifty 25,963 · Sensex 84,512 (Wed close)",
+  "Fed 4.00–4.25% (+25 bp) · S&P 500 7,258 (flat) · Repo 6.00% · USD/INR 92.53"
  ],
  "tracked": [
   "ather",
@@ -12,441 +12,443 @@ window.DAY = {
   "teradyne",
   "tvs"
  ],
- "asof": "US close on Tue 8 Dec; Indian close on Tue 8 Dec; built at about 8 am IST on 9 Dec, before the Indian open. Sections 1–10 below were verified on 7 Dec and still stand; today's update is at the top.",
+ "asof": "US close on Wed 9 Dec (after the Fed); Indian close on Wed 9 Dec; built at about 8 am IST on 10 Dec, before the Indian open. Sections 1–10 below were verified on 7 Dec; today's update at the top supersedes them where they differ.",
  "ib": [
   {
    "l": "Fundamentals",
-   "q": "A company records ₹30 of stock-based compensation. Which is true?",
+   "q": "Which inventory method is NOT allowed under Ind AS / IFRS?",
    "o": [
-    "It reduces cash by ₹30",
-    "It lowers EBIT and net income, is added back in CFO as non-cash, and dilutes shareholders instead of using cash",
-    "It has no effect on the income statement",
-    "It is recorded only in financing cash flow"
+    "FIFO",
+    "Weighted average",
+    "LIFO",
+    "Specific identification"
    ],
-   "a": 1,
-   "e": "SBC is a real economic cost paid in shares. Many analysts subtract it from 'adjusted' EBITDA or FCF rather than ignore it, and count the dilution in the share count."
+   "a": 2,
+   "e": "LIFO is allowed under US GAAP but not IFRS/Ind AS. In inflation, LIFO gives higher COGS, lower profit and lower tax, so watch it when comparing US and Indian peers."
   },
   {
    "l": "Fundamentals",
-   "q": "Under Ind AS 116 / IFRS 16, a lessee's operating-style lease moves on balance sheet. Effect on EBITDA?",
+   "q": "A customer prepays ₹100 for a service to be delivered next year. Today's effect?",
    "o": [
-    "EBITDA falls",
-    "EBITDA rises, because rent is replaced by depreciation (below EBITDA) and interest",
-    "No change",
-    "EBITDA rises only for short leases"
+    "Revenue +100",
+    "Cash +100 and deferred revenue (liability) +100; no revenue yet",
+    "Receivables +100",
+    "No entry"
    ],
    "a": 1,
-   "e": "So when comparing EV/EBITDA across firms, include lease liabilities in EV consistently, or use pre-Ind AS 116 EBITDA with leases excluded from EV."
+   "e": "Revenue is recognised when the service is delivered (Ind AS 115). Growing deferred revenue boosts CFO ahead of earnings, which is common in SaaS."
   },
   {
    "l": "Fundamentals",
-   "q": "Accrued expenses rise by ₹10 during the year. Effect on cash flow from operations?",
+   "q": "A machine with book value ₹80 is sold for ₹100. Cash flow statement treatment?",
    "o": [
-    "−₹10",
-    "+₹10",
-    "No effect",
-    "+₹10 in CFF"
+    "CFO +100",
+    "CFO −20 (remove the non-cash gain) and CFI +100",
+    "CFI +20 only",
+    "CFF +100"
    ],
    "a": 1,
-   "e": "An increase in a current liability means an expense was recorded but not yet paid in cash, so CFO adds it back."
+   "e": "The ₹20 gain is in net income, but the cash belongs in investing. Subtract it in CFO so it isn't counted twice."
   },
   {
    "l": "Fundamentals",
-   "q": "Prepaid expenses rise by ₹10. Effect on CFO?",
+   "q": "What are the five steps of revenue recognition under Ind AS 115 / IFRS 15?",
    "o": [
-    "+₹10",
-    "−₹10",
-    "Nil",
-    "−₹10 in CFI"
+    "Bill, ship, collect, book, audit",
+    "Identify the contract → identify performance obligations → set the transaction price → allocate it to obligations → recognise revenue as each obligation is satisfied",
+    "Order, invoice, cash, profit, tax",
+    "Only cash received counts"
    ],
    "a": 1,
-   "e": "An increase in a current asset uses cash: you paid now for a benefit later."
+   "e": "It matters for bundles (hardware plus service), long contracts and variable consideration like discounts and rebates."
   },
   {
    "l": "Fundamentals",
-   "q": "A company pays a ₹20 dividend. Walk it through the three statements.",
+   "q": "A lawsuit is possible but not probable. Accounting treatment?",
    "o": [
-    "NI −20, cash −20",
-    "No IS effect; CFF −20; cash −20; retained earnings −20",
-    "IS expense of 20 and CFO −20",
-    "Only the balance sheet changes, no cash flow"
+    "Recognise a provision",
+    "Disclose it as a contingent liability in the notes; no provision",
+    "Ignore it entirely",
+    "Write down equity"
    ],
    "a": 1,
-   "e": "Dividends are a distribution of profit, not an expense. The balance sheet balances: cash (asset) −20 = retained earnings (equity) −20."
+   "e": "Provision if probable and reliably measurable; disclose if possible; ignore if remote. In diligence, read the notes for these."
   },
   {
    "l": "Fundamentals",
-   "q": "Why does capitalising interest during construction flatter reported profit?",
+   "q": "A marketplace sells ₹1,000 of third-party goods and keeps a 10% commission. As an agent, it reports revenue of:",
    "o": [
-    "It increases revenue",
-    "Interest is added to the asset's cost instead of being expensed, so interest expense is lower now (and the cash outflow sits in capex/CFI)",
-    "It reduces tax to zero",
-    "It is not allowed under Ind AS"
+    "₹1,000",
+    "₹100",
+    "₹900",
+    "₹1,100"
    ],
    "a": 1,
-   "e": "The cost comes back later as higher depreciation. Check interest coverage using total interest paid, not just expensed interest."
+   "e": "Agents report net (the commission). Principals that control the goods report gross. GMV ≠ revenue, a classic trap with internet companies such as Eternal (Zomato)."
+  },
+  {
+   "l": "Fundamentals",
+   "q": "Why do companies report 'adjusted EPS' excluding amortisation of acquired intangibles?",
+   "o": [
+    "It is a cash cost",
+    "It is a non-cash charge created by past acquisitions (purchase accounting), so it makes serial acquirers comparable",
+    "It is required by law",
+    "It increases tax"
+   ],
+   "a": 1,
+   "e": "Be sceptical: the acquisitions cost real money. Compare adjusted and GAAP numbers and check what else gets added back."
   },
   {
    "l": "Valuation basics",
-   "q": "Why add non-controlling (minority) interest when going from equity value to EV?",
+   "q": "Nifty 50 weights its stocks by:",
    "o": [
-    "It is debt",
-    "Consolidated EBITDA includes 100% of subsidiaries, so EV must include the share owned by outsiders too",
-    "It is a tax adjustment",
-    "Regulators require it"
+    "Total market cap",
+    "Free-float market cap",
+    "Revenue",
+    "Equal weights"
    ],
    "a": 1,
-   "e": "Consistency rule: whatever earnings the multiple's denominator includes, the numerator must pay for."
+   "e": "Promoter and locked-in holdings are excluded. That's why large promoter-held companies have lower index weights than their total size suggests."
   },
   {
    "l": "Valuation basics",
-   "q": "Why subtract equity-method (associate) investments in the EV bridge?",
+   "q": "Company: market cap ₹1,000 cr, debt ₹100 cr, cash ₹300 cr. Enterprise value?",
    "o": [
-    "They are liabilities",
-    "Their earnings are not in EBITDA (only a share of net income below EBIT), so their value should not sit in EV",
-    "They are always worth zero",
-    "They are cash"
+    "₹1,400 cr",
+    "₹800 cr",
+    "₹1,200 cr",
+    "₹1,000 cr"
    ],
    "a": 1,
-   "e": "Alternatively value them separately and add them in a sum-of-the-parts. Same consistency logic as minority interest, in reverse."
+   "e": "EV = 1,000 + 100 − 300 = ₹800 cr. Net cash makes EV smaller than market cap."
   },
   {
    "l": "Valuation basics",
-   "q": "100 basic shares, share price ₹100, 10 options with strike ₹50. Diluted shares by the treasury stock method?",
+   "q": "Why did analysts use EV/EBITDAR for airlines and retailers (before Ind AS 116)?",
    "o": [
-    "110",
-    "105",
-    "100",
-    "95"
+    "It's required",
+    "It adds back rent, so companies that lease and companies that own assets can be compared (with capitalised leases added to EV)",
+    "It's simpler",
+    "Rent is not a real cost"
    ],
    "a": 1,
-   "e": "Exercise proceeds = 10 × 50 = ₹500, which buys back 500/100 = 5 shares. Net new shares = 10 − 5 = 5, so 105 diluted shares."
+   "e": "Since Ind AS 116 most leases sit on the balance sheet anyway. Either way, the numerator and denominator must be consistent."
   },
   {
    "l": "Valuation basics",
-   "q": "A convertible bond converts into 20 shares (conversion price ₹50). The share price is ₹80. How do you treat it in diluted shares?",
+   "q": "Which multiple is standard for valuing banks?",
    "o": [
-    "Ignore it",
-    "It is in the money: add 20 shares (if-converted) and add back its after-tax interest to earnings for diluted EPS",
-    "Add it to debt only",
-    "Count 12 shares"
+    "EV/EBITDA",
+    "P/B (and P/E), often tied to ROE",
+    "EV/Sales",
+    "EV/EBIT"
    ],
    "a": 1,
-   "e": "Out of the money (price below ₹50), treat it as debt. In the money, treat it as equity, and don't double count it in debt."
+   "e": "For a bank, debt is raw material, not financing, so EV is meaningless. Justified P/B = (ROE − g) / (Ke − g)."
   },
   {
    "l": "Valuation basics",
-   "q": "Levered beta 1.2, D/E 0.5, tax 25%. Unlevered beta (Hamada)?",
+   "q": "Life insurers in India are usually valued on:",
    "o": [
-    "0.80",
-    "0.87",
-    "1.05",
-    "1.65"
+    "EV/EBITDA",
+    "Price to embedded value (P/EV) and value of new business (VNB) margin",
+    "P/Sales",
+    "Dividend yield only"
    ],
    "a": 1,
-   "e": "βu = βL / (1 + (1 − t) × D/E) = 1.2 / (1 + 0.75 × 0.5) = 1.2 / 1.375 ≈ 0.87. Unlever peers, take the median, then relever at your target's structure."
+   "e": "Embedded value = net worth plus the present value of profits from in-force policies. VNB measures how profitable each year's new sales are."
   },
   {
    "l": "Valuation basics",
-   "q": "Relever an unlevered beta of 0.87 at a target D/E of 1.0 (tax 25%).",
+   "q": "Why are precedent transaction multiples usually higher than trading comps?",
    "o": [
-    "0.87",
-    "1.53",
-    "1.74",
-    "1.09"
+    "Errors",
+    "They include a control premium and, often, expected synergies",
+    "Old data is always higher",
+    "Taxes"
    ],
    "a": 1,
-   "e": "βL = βu × (1 + (1 − t) × D/E) = 0.87 × 1.75 ≈ 1.53. More debt means more equity risk."
+   "e": "Buying control lets the acquirer change strategy and capture synergies, so buyers pay up. Market timing also matters: precedents done at peak valuations inflate the range."
   },
   {
    "l": "Valuation basics",
-   "q": "What does the mid-year convention do in a DCF?",
+   "q": "Undisturbed share price ₹100; offer ₹120. Control premium?",
    "o": [
-    "Discounts each year's cash flow by a full year",
-    "Discounts each year's cash flow as if received mid-year (t = 0.5, 1.5 …), which slightly raises value",
-    "Removes the terminal value",
-    "Changes WACC"
+    "16.7%",
+    "20%",
+    "120%",
+    "2%"
    ],
    "a": 1,
-   "e": "Cash comes in through the year, not on 31 March. Be consistent with how you discount the terminal value."
+   "e": "(120 − 100) / 100 = 20%. Use the 'undisturbed' price from before any leak or rumour."
   },
   {
    "l": "Valuation basics",
-   "q": "Exit-multiple terminal value is ₹1,000. Next year's FCF after the forecast is ₹60 and WACC is 10%. Implied perpetual growth?",
+   "q": "What does a 'football field' chart show?",
    "o": [
-    "2%",
-    "4%",
-    "6%",
-    "10%"
+    "Sports stats",
+    "Valuation ranges from several methods (comps, precedents, DCF, 52-week range) side by side, for a pitch or fairness opinion",
+    "Only DCF output",
+    "A deal timeline"
    ],
    "a": 1,
-   "e": "1,000 = 60 / (0.10 − g), so 0.10 − g = 0.06 and g = 4%. Always cross-check your exit multiple against a sensible implied growth rate."
+   "e": "The overlap of the bars guides the recommended range. The 52-week range is a reference point, not a valuation method."
   },
   {
    "l": "Valuation basics",
-   "q": "EBIT 200, tax 25%, D&A 50, capex 70, increase in NWC 20. Unlevered FCF?",
+   "q": "In a DCF, terminal value is often what share of EV?",
    "o": [
-    "160",
-    "110",
-    "130",
-    "90"
+    "5–10%",
+    "About 60–80% or more",
+    "Exactly 50%",
+    "Under 1%"
    ],
    "a": 1,
-   "e": "UFCF = EBIT(1 − t) + D&A − capex − ΔNWC = 150 + 50 − 70 − 20 = 110. No interest, since it belongs to all capital providers."
+   "e": "That's why TV assumptions (g, exit multiple) dominate. Always show sensitivity tables on WACC and g."
   },
   {
    "l": "Valuation basics",
-   "q": "Pre-tax cost of debt 10%, tax rate 25%. After-tax cost of debt for WACC?",
+   "q": "An Indian company's FY ends in March. FY26 (to Mar-26) EBITDA ₹100 cr, FY27E ₹120 cr. Calendarised CY26 EBITDA?",
    "o": [
-    "10%",
-    "7.5%",
-    "2.5%",
-    "12.5%"
+    "₹110 cr",
+    "₹115 cr",
+    "₹120 cr",
+    "₹105 cr"
    ],
    "a": 1,
-   "e": "Kd × (1 − t) = 7.5%. Interest is tax-deductible, which is the debt tax shield."
+   "e": "CY26 = Jan–Mar 26 (¼ of FY26) + Apr–Dec 26 (¾ of FY27) = 25 + 90 = ₹115 cr. Calendarise before comparing with December-year-end peers."
   },
   {
    "l": "Intermediate",
-   "q": "All-stock deal: acquirer P/E 20x, it pays 15x the target's earnings. First-cut verdict?",
+   "q": "Acquirer borrows at 8% (25% tax) to buy a target priced at 14.3x earnings. Debt-funded: accretive or dilutive?",
    "o": [
     "Dilutive",
-    "Accretive: it issues 'expensive' paper (5% earnings yield) to buy earnings yielding 6.7%",
+    "Accretive: after-tax cost of debt 6% is below the target's 7% earnings yield",
     "Neutral",
-    "Can't say anything"
+    "Depends only on revenue"
    ],
    "a": 1,
-   "e": "Rule of thumb: in a stock deal, buying at a lower P/E than your own is accretive (ignoring synergies, fees and purchase-accounting changes)."
+   "e": "For a cash or debt deal, compare the after-tax cost of funds with the target's earnings yield (1/P/E). For a stock deal, compare with the acquirer's own earnings yield."
   },
   {
    "l": "Intermediate",
-   "q": "Which synergies do buyers and banks usually trust more?",
+   "q": "Price ₹500 cr; target's book net assets ₹300 cr; asset write-up ₹50 cr; tax 25% (creates a DTL). Goodwill?",
    "o": [
-    "Revenue synergies",
-    "Cost synergies (procurement, overlapping SG&A, plants), because they're more within management's control",
-    "Both equally",
-    "Neither"
+    "₹150 cr",
+    "₹162.5 cr",
+    "₹200 cr",
+    "₹212.5 cr"
    ],
    "a": 1,
-   "e": "Revenue synergies depend on customers' behaviour. Integration costs come first, and synergies are usually phased in over 2–3 years."
+   "e": "Fair value of net assets = 300 + 50 − 12.5 (DTL) = 337.5. Goodwill = 500 − 337.5 = ₹162.5 cr."
   },
   {
    "l": "Intermediate",
-   "q": "What is an earn-out?",
+   "q": "Acquirer NI ₹100 cr, 50 cr shares (EPS ₹2). Target NI ₹20 cr. Acquirer issues 10 cr new shares. Pro forma EPS?",
    "o": [
+    "₹1.83",
+    "₹2.00",
+    "₹2.40",
+    "₹1.67"
+   ],
+   "a": 1,
+   "e": "(100 + 20) / (50 + 10) = 120 / 60 = ₹2.00: EPS-neutral before synergies and deal effects."
+  },
+  {
+   "l": "Intermediate",
+   "q": "Acquirer NI ₹100 cr, 50 cr shares. Target NI ₹10 cr; 10 cr new shares issued. Pre-tax synergies needed to break even on EPS (tax 25%)?",
+   "o": [
+    "₹10 cr",
+    "About ₹13.3 cr",
+    "₹20 cr",
+    "₹7.5 cr"
+   ],
+   "a": 1,
+   "e": "To keep EPS at ₹2 you need NI of 2 × 60 = ₹120 cr, so ₹10 cr after tax, or 10 / 0.75 ≈ ₹13.3 cr pre-tax."
+  },
+  {
+   "l": "Intermediate",
+   "q": "Why do acquirers value a target's tax losses (NOLs) with caution?",
+   "o": [
+    "They're worthless",
+    "They can shield future profits, but tax rules (US §382, India §72A and continuity tests) limit their use after a change of control",
+    "They count as cash",
+    "They're always fully usable"
+   ],
+   "a": 1,
+   "e": "Value them separately: the PV of tax savings within the limits, probability-weighted."
+  },
+  {
+   "l": "Intermediate",
+   "q": "A 'bear hug' is:",
+   "o": [
+    "A defence tactic",
+    "An unsolicited offer to the board at a big premium, often made public, to pressure it to negotiate",
     "A break fee",
-    "Part of the price paid later only if the target hits agreed targets (e.g. EBITDA)",
-    "A financing covenant",
-    "A management bonus pool"
+    "A form of debt"
    ],
    "a": 1,
-   "e": "It bridges a valuation gap between an optimistic seller and a cautious buyer, but disputes over how targets are measured are common."
+   "e": "It sits between friendly and hostile. It is often followed by a tender offer if the board refuses."
   },
   {
    "l": "Intermediate",
-   "q": "A reverse termination (break) fee is paid by:",
+   "q": "A 'go-shop' clause lets the target:",
    "o": [
-    "The target to the buyer",
-    "The buyer to the target, if the deal fails for reasons like financing or regulatory approval",
-    "The bank",
-    "Shareholders"
+    "Never talk to other bidders",
+    "Actively solicit better offers for a set period after signing, usually with a lower break fee",
+    "Cancel for free",
+    "Reprice the deal"
    ],
    "a": 1,
-   "e": "A regular break fee is paid by the target, for example if it accepts a better offer. Big antitrust-risk deals often carry large reverse fees."
+   "e": "It's common in sponsor take-privates, to show the board met its fiduciary duty. A no-shop clause prohibits soliciting."
   },
   {
    "l": "Intermediate",
-   "q": "Under SEBI's takeover code (SAST 2011), acquiring 25% or more of voting rights in a listed company triggers:",
+   "q": "A MAC (material adverse change) clause lets the buyer:",
    "o": [
-    "Nothing",
-    "A mandatory open offer for at least 26% more of the shares",
-    "Delisting",
-    "An automatic merger"
+    "Cut the price whenever it likes",
+    "Walk away if the target suffers a significant, lasting adverse event between signing and closing (as defined in the agreement)",
+    "Get a break fee",
+    "Delay forever"
    ],
    "a": 1,
-   "e": "The idea is to give public shareholders an exit at a fair price when control changes. The open offer price has rules based on recent prices."
-  },
-  {
-   "l": "Intermediate",
-   "q": "In a stock deal with a fixed exchange ratio, who bears the risk of the acquirer's share price moving before closing?",
-   "o": [
-    "The acquirer",
-    "The target's shareholders: the value they receive moves with the acquirer's price",
-    "Nobody",
-    "The bank"
-   ],
-   "a": 1,
-   "e": "With a fixed value (floating ratio), the acquirer bears it through dilution. A collar caps the movement within a range."
+   "e": "Courts set a high bar. Industry-wide events are usually carved out unless they hit the target disproportionately."
   },
   {
    "l": "Advanced",
-   "q": "An LBO makes 2.0x MOIC. Approximate IRR over 3 years versus 5 years?",
+   "q": "Buy at 10x EBITDA of ₹100 cr with 60% debt. Exit in 5 years at 10x EBITDA of ₹150 cr, with net debt down to ₹400 cr. MOIC?",
    "o": [
-    "26% vs 15%",
-    "15% vs 26%",
-    "20% vs 20%",
-    "33% vs 20%"
-   ],
-   "a": 0,
-   "e": "2^(1/3) ≈ 1.26 → 26%; 2^(1/5) ≈ 1.149 → 15%. The same multiple over a longer hold means a lower IRR, which is why sponsors care about timing."
-  },
-  {
-   "l": "Advanced",
-   "q": "3.0x money in 5 years is roughly what IRR?",
-   "o": [
-    "20%",
-    "25%",
-    "30%",
-    "60%"
+    "1.5x",
+    "2.75x",
+    "3.75x",
+    "2.0x"
    ],
    "a": 1,
-   "e": "3^(1/5) ≈ 1.246, so about 25%. Handy table: 2x/3y ≈ 26%, 2x/5y ≈ 15%, 3x/5y ≈ 25%."
+   "e": "Equity in = 1,000 × 40% = 400. Exit equity = 1,500 − 400 = 1,100. MOIC = 1,100/400 = 2.75x (IRR about 22%). Returns come from EBITDA growth and deleveraging, with no multiple expansion."
   },
   {
    "l": "Advanced",
-   "q": "The three classic levers in an LBO value-creation bridge are:",
+   "q": "What is a cash sweep in an LBO?",
    "o": [
-    "Fees, taxes, FX",
-    "EBITDA growth, multiple expansion, and debt paydown (deleveraging)",
-    "Dividends, buybacks, splits",
-    "Revenue, capex, NWC"
+    "A dividend to the sponsor",
+    "A requirement to use excess free cash flow to prepay debt (often a % of excess cash), speeding up deleveraging",
+    "A fee",
+    "An equity cure"
    ],
    "a": 1,
-   "e": "Investors prefer returns from EBITDA growth (operational) over multiple expansion (market luck)."
+   "e": "In models, it sits after mandatory amortisation. Faster paydown boosts equity value at exit but limits flexibility."
   },
   {
    "l": "Advanced",
-   "q": "Term Loan A versus Term Loan B. Which is correct?",
+   "q": "Why do mezzanine lenders often get warrants?",
    "o": [
-    "Both are bullet bonds",
-    "TLA amortises meaningfully and is held by banks; TLB has minimal amortisation (about 1% a year) with a bullet, and is sold to institutional investors",
-    "TLB is always secured second-lien",
-    "TLA has the highest rate"
-   ],
-   "a": 1,
-   "e": "TLB carries a higher spread for its longer, back-ended profile. It is the workhorse of sponsor-backed LBOs."
-  },
-  {
-   "l": "Advanced",
-   "q": "PE fund with an 8% hurdle, 20% carry and a full GP catch-up. Once LPs pass the hurdle and the catch-up completes, the GP has received:",
-   "o": [
-    "8% of profits",
-    "20% of total profits",
-    "20% of profits above 8% only",
-    "Nothing"
-   ],
-   "a": 1,
-   "e": "The catch-up sends most or all distributions to the GP until it has 20% of all profits to date. Then the split is 80/20."
-  },
-  {
-   "l": "Advanced",
-   "q": "What is a GP clawback?",
-   "o": [
-    "A fee rebate",
-    "A requirement for the GP to return carry it was paid early if, at the end of the fund, it received more than its agreed share",
-    "A management fee",
-    "A type of covenant"
-   ],
-   "a": 1,
-   "e": "Most relevant under deal-by-deal (American) waterfalls, where early winners can over-pay carry."
-  },
-  {
-   "l": "Advanced",
-   "q": "Why do LP-led secondary buyers often pay a discount to NAV?",
-   "o": [
-    "NAV is always overstated",
-    "They provide liquidity to sellers, take on unfunded commitments, and price in time and valuation risk",
     "Regulation",
-    "It is tax-free"
+    "An 'equity kicker' that boosts their return in exchange for subordination",
+    "To vote on the board",
+    "To avoid tax"
    ],
    "a": 1,
-   "e": "Discounts widen when markets are stressed. GP-led continuation vehicles are the other big part of the secondaries market."
+   "e": "Mezz target returns sit between senior debt and equity, roughly the mid-teens, from cash interest plus PIK plus warrants."
   },
   {
    "l": "Advanced",
-   "q": "A VC invests ₹30 cr for 30% with a 1x non-participating liquidation preference. The company is sold for ₹60 cr. The VC gets?",
+   "q": "A secondary buyout is:",
    "o": [
-    "₹18 cr",
+    "An IPO",
+    "A sale of a PE-owned company to another PE firm",
+    "A share buyback",
+    "A carve-out"
+   ],
+   "a": 1,
+   "e": "Common exits. Critics ask how much value is left for the second sponsor, so buyers focus on operational upside."
+  },
+  {
+   "l": "Advanced",
+   "q": "What is 'sweet equity' in a buyout?",
+   "o": [
+    "Preferred stock",
+    "Ordinary shares offered to management at a low entry price, so they share in upside above the sponsor's preferred instruments",
+    "Bank debt",
+    "Bonus cash"
+   ],
+   "a": 1,
+   "e": "It aligns management with the exit value. The sponsor usually holds most of its money in loan notes or preference shares that rank ahead."
+  },
+  {
+   "l": "Advanced",
+   "q": "Typical GP commitment to its own fund is about:",
+   "o": [
+    "0%",
+    "1–3% (sometimes more)",
+    "50%",
+    "25%"
+   ],
+   "a": 1,
+   "e": "Skin in the game aligns the GP with LPs. Some GPs fund it through management fee waivers."
+  },
+  {
+   "l": "Advanced",
+   "q": "VC owns 30% with a 1x participating preferred on a ₹30 cr investment. Exit ₹200 cr. VC receives?",
+   "o": [
+    "₹60 cr",
+    "₹81 cr",
     "₹30 cr",
-    "₹48 cr",
-    "₹60 cr"
+    "₹90 cr"
    ],
    "a": 1,
-   "e": "It chooses the better of converting (30% × 60 = ₹18 cr) or taking its preference (₹30 cr). At a ₹200 cr exit it would convert and take ₹60 cr."
+   "e": "It takes its ₹30 cr first, then 30% of the remaining 170 (₹51 cr), for ₹81 cr in total: the 'double dip'. Non-participating would have converted for ₹60 cr."
   },
   {
    "l": "Advanced",
-   "q": "An investor puts in ₹20 cr for 20% of a startup. Pre-money valuation?",
+   "q": "How does growth equity typically differ from a buyout?",
    "o": [
-    "₹100 cr",
-    "₹80 cr",
-    "₹120 cr",
-    "₹20 cr"
+    "More leverage",
+    "Minority stakes in growing, often profitable firms, with little or no leverage and returns driven by growth",
+    "Always majority control",
+    "Only distressed companies"
    ],
    "a": 1,
-   "e": "Post-money = 20 / 20% = ₹100 cr. Pre-money = post-money − new money = ₹80 cr."
+   "e": "It uses protective rights (board seat, vetoes, liquidation preference) instead of control."
   },
   {
    "l": "Advanced",
-   "q": "EBIT ₹120 cr, interest expense ₹30 cr. Interest coverage?",
+   "q": "A callable bond trades above par. Which yield should you quote to be conservative?",
    "o": [
-    "0.25x",
-    "4.0x",
-    "3.0x",
-    "150x"
+    "Yield to maturity",
+    "Yield to worst (the lowest of yield to call and yield to maturity)",
+    "Current yield",
+    "Coupon rate"
    ],
    "a": 1,
-   "e": "EBIT / interest = 4.0x. Lenders also look at (EBITDA − capex) / interest and fixed-charge coverage."
+   "e": "Above par, the issuer is likely to call when rates fall, so yield to call is usually the worst case."
   },
   {
    "l": "Advanced",
-   "q": "Debt ₹500 cr, cash ₹100 cr, EBITDA ₹200 cr. Net leverage?",
+   "q": "What is an equity cure in a credit agreement?",
    "o": [
-    "2.5x",
-    "2.0x",
-    "3.0x",
-    "0.5x"
+    "Converting debt to equity",
+    "The sponsor injecting equity that counts as EBITDA (or debt paydown) to fix a covenant breach",
+    "A dividend",
+    "A refinancing"
    ],
    "a": 1,
-   "e": "Net debt / EBITDA = 400 / 200 = 2.0x. Covenants usually define 'EBITDA' with add-backs, so read the credit agreement."
-  },
-  {
-   "l": "Advanced",
-   "q": "Net margin 10%, asset turnover 1.5x, equity multiplier (assets/equity) 2.0x. ROE (DuPont)?",
-   "o": [
-    "15%",
-    "30%",
-    "20%",
-    "3%"
-   ],
-   "a": 1,
-   "e": "ROE = 10% × 1.5 × 2.0 = 30%. DuPont shows whether ROE comes from profitability, efficiency or leverage."
-  },
-  {
-   "l": "Advanced",
-   "q": "A bond has modified duration 7. Yields rise 50 bp. Approximate price change?",
-   "o": [
-    "+3.5%",
-    "−3.5%",
-    "−7%",
-    "−0.5%"
-   ],
-   "a": 1,
-   "e": "ΔP/P ≈ −duration × Δy = −7 × 0.5% = −3.5%. Convexity makes the actual fall slightly smaller. Relevant with US 10-year yields near 5%."
+   "e": "It is usually limited, for example to 2 times in 4 quarters and not consecutive quarters, so sponsors can't paper over deep problems."
   }
  ],
  "brief": {
-  "title": "Overnight: Wall Street steadies before the Fed's expected hike; India flat, rupee firmer",
-  "lead": "Good morning. After Monday's AI and chip slide, US stocks bounced on Tuesday, led by software and cybersecurity. The Fed's decision lands tonight US time, which is just after midnight in India. India finished flat on expiry day, the rupee gained, and oil steadied around $90. Sections 1–10 below hold the full connected picture (verified on 7 December).",
+  "title": "Overnight: the Fed hikes to 4.00–4.25% and signals two more in 2027; Broadcom's AI blowout lifts chips after hours",
+  "lead": "Good morning. The Fed did what was expected, but the message was hawkish. Officials now see two more hikes next year, yet Wall Street finished flat after erasing a 1.4% drop. After the close, Broadcom's AI numbers and Nvidia's long-delayed filing lifted tech in after-hours trading, and Asia is opening higher. US inflation (CPI) comes out tonight. Sections 1–10 below hold the full connected picture (verified on 7 December); where they differ, today's update at the top is the latest.",
   "sections": [
    {
-    "h": "Overnight and today (about 8 am IST, Wednesday 9 December)",
+    "h": "Overnight and today (about 8 am IST, Thursday 10 December)",
     "p": [
-     "Wall Street recovered on Tuesday. The S&P 500 rose 0.48% to 7,257.08, the Nasdaq 0.84% to 24,026.11 and the Dow 0.63% to 50,738.80. The leaders were software and cybersecurity: SailPoint and Okta rose about 10–11%, CrowdStrike about 6% and Palo Alto almost 5%. Chips did not join in. Nvidia slipped about 0.9% ahead of a Wednesday deadline to file its delayed quarterly report, and Micron fell about 1.9%. [34][35]",
-     "*The Fed:* the two-day meeting began on Tuesday. The decision is due Wednesday afternoon in Washington, which is about 12:30 am Thursday in India. Futures price roughly a 95% chance of a quarter-point hike to 4.00–4.25%. The new dot plot matters more than the hike itself: it shows whether more hikes are coming in 2027. The 10-year Treasury yield is about 5.0%; one source has 5.03%, another unchanged at 5.00%. [34][35]",
-     "*India:* a flat expiry day. The Nifty edged up 14 points (+0.05%) to 25,935.35, and the Sensex slipped 71 points (−0.08%) to 84,406.94. Banks dragged (Bank Nifty −110 to 64,156), while consumer durables (+2.3%, led by Titan, up about 3%), realty, defence and midcaps (Nifty Midcap +0.8%) found buyers. Analysts say a sustained move above 26,000 is the trigger for the next leg up, with support at 25,500–25,800. [36][37]",
-     "*Rupee and oil:* the rupee rose 18 paise to 92.54 per dollar, helped by foreign inflows. HDFC Sky reports foreign investors net bought about $1.36 bn of Indian shares so far in December. [38][36] Brent settled up $0.86 (+0.96%) at $90.75, and WTI at $82.29. **Correction:** yesterday's page said Brent rose to about $92.9 on Monday. Settlement data implies it actually closed near $89.9, so that figure was likely an intraday level. [35][39]",
-     "*Coming up:* the Fed decision (early Thursday IST), then US November CPI on Thursday 10 December. Broadcom's results this week are the next read on AI-chip demand, and so on Teradyne. In India, Ather meets investors at a Nomura event in Bengaluru today."
+     "**The Fed hiked, as expected, and turned more hawkish on 2027.** The FOMC raised the funds rate by 25 bp to 4.00–4.25%, its second hike this cycle, by a unanimous 12–0 vote. The new dot plot moved the median for end-2027 up to 4.6% from 4.1%, which implies two more quarter-point hikes next year; 17 of 18 officials see rates higher than today by end-2027. Officials see PCE inflation at 3.7% this year, easing to 2.4% in 2027, and raised their growth forecasts (GDP 2.9% in 2026). Chair Kevin Warsh said inflation is still too high and the Fed is ready to act. The next meeting is 26–27 January. [40][41]",
+     "*How markets took it:* stocks erased a 1.4% intraday fall to finish flat. The S&P 500 closed at 7,258.07 (+0.01%), the Dow at 50,735.17 (−0.01%), the Nasdaq at 24,063.38 (+0.16%) and the Russell 2000 at +0.68%. Micron jumped about 11%, while Microsoft fell about 4%. Treasuries rallied: the 10-year is near 4.97%. Saxo reports markets now price about 75 bp more tightening by June 2027 (single source). [42][43]",
+     "*After the bell:* **Broadcom** reported fiscal Q4 revenue of $35.4 bn (+97% YoY), with AI chip revenue of $22.3 bn (+245%). It guided Q1 AI revenue to $26.0 bn and total revenue to about $38.7 bn, and the shares rose about 3% after hours. **Nvidia** finally filed its delayed 10-Q. It disclosed SEC and DOJ investigations into flows of its chips to restricted Chinese buyers, and a material weakness in internal controls. The shares still rose about 3% after hours, because the filing itself removed a big uncertainty. Adobe fell about 5% on weak guidance. [43][44][45][46]",
+     "*Why it matters for India and our stocks:* Broadcom's numbers say AI-chip demand is still accelerating. That supports test-equipment makers like **Teradyne**, but it can also pull foreign money back towards AI-heavy markets: Korea's KOSPI opened up 2.5–3.1% this morning. India has been the 'non-AI' destination, so watch foreign flows. One report has GIFT Nifty pointing to a roughly 50-point lower open (single source). [43][52]",
+     "*India, Wednesday:* the Nifty rose 0.11% to 25,963.35, its third straight gain, and the Sensex rose 0.13% to 84,512.45. Both gave up most of their intraday gains. IT led (+1.4%; HCL Tech +3.0%, Infosys +2.1%) and PSU banks rose 1.2%. Eternal (Zomato) was the top Nifty gainer at +6.2%. Consumer durables and realty fell about 1.5% each. [47][48] The rupee was flat at 92.53. [49]",
+     "*Oil:* Brent fell on a larger-than-expected US crude stock build (+2.4 million barrels), despite fresh tanker incidents near Hormuz. Sources differ on the settlement, at $90.10 (−0.7%) or $89.70 (−1.16%), so call it about $90. The EIA sees Brent averaging $85 in 2027, against about $96 this year. [50][51]",
+     "*Today:* US November CPI. A hot print would back the Fed's hawkish dots; a soft one would revive hopes that December's hike is the last for a while. In India, watch whether IT keeps leading after Broadcom."
     ]
    },
    {
@@ -521,7 +523,7 @@ window.DAY = {
      "Oil is the root. High crude widens India's import bill and trade deficit, pressures the rupee and feeds inflation. That inflation forced the RBI to hike, which lifts bond yields and hurts rate-sensitive sectors like banks, autos and real estate.",
      "In the US, the same oil shock plus tariffs keeps inflation near 4%, so the Fed is hiking even as jobs stall. Higher US yields normally pull money out of emerging markets and weaken the rupee.",
      "What broke that pattern in November is the AI rotation. Global investors cut exposure to AI-heavy Taiwan, Korea and US tech, and India, which is short on AI hardware but strong on domestic growth (7.9% GDP), became the destination. That inflow supported the rupee and equities and is why the RBI could be aggressive on rates without a currency crisis.",
-     "To sum up: Fed 3.75–4.00% heading to 4.00–4.25% this week; US 10-year near 5%; Brent about $91; RBI repo 6.00% after a 50 bp hike; CPI 6.09%; GDP 7.9%; rupee about 92.5; reserves about $699 billion; Sensex 84,407 and Nifty 25,935 (8 Dec close). The key risks to watch are the Fed decision on 9 December (US time), India's November CPI print in mid-December, and any escalation around Hormuz. Any jump in oil cascades straight into the rupee, bond yields and the RBI's next move."
+     "To sum up: Fed now 4.00–4.25% after the 9 Dec hike; US 10-year near 5%; Brent about $91; RBI repo 6.00% after a 50 bp hike; CPI 6.09%; GDP 7.9%; rupee about 92.5; reserves about $699 billion; Sensex 84,407 and Nifty 25,935 (8 Dec close). The key risks to watch are the Fed decision on 9 December (US time), India's November CPI print in mid-December, and any escalation around Hormuz. Any jump in oil cascades straight into the rupee, bond yields and the RBI's next move."
     ]
    }
   ],
@@ -553,8 +555,8 @@ window.DAY = {
    ],
    [
     "USD/INR",
-    "92.54",
-    "Close, 8 Dec (+18 paise)"
+    "92.53",
+    "Close, 9 Dec (flat)"
    ],
    [
     "Forex reserves",
@@ -568,33 +570,33 @@ window.DAY = {
    ],
    [
     "Fed funds",
-    "3.75–4.00%",
-    "Decision 9 Dec US (~12:30 am IST 10 Dec); +25 bp ~95% priced"
+    "4.00–4.25%",
+    "+25 bp on 9 Dec (12–0); 2027 median dot 4.6%"
    ],
    [
     "US 10Y",
-    "~5.0%",
-    "Close, 8 Dec (5.00–5.03% by source)"
+    "~4.97%",
+    "After the Fed, 9 Dec"
    ],
    [
     "Brent",
-    "$90.75",
-    "Settle, 8 Dec (+0.96%); WTI $82.29"
+    "~$90",
+    "Settle, 9 Dec ($89.70–90.10 by source)"
    ],
    [
     "Sensex / Nifty",
-    "84,407 / 25,935",
-    "Close, 8 Dec"
+    "84,512 / 25,963",
+    "Close, 9 Dec"
    ],
    [
     "Next big events",
-    "Fed 9 Dec · CPI 10 Dec",
+    "US CPI 10 Dec · FOMC 26–27 Jan",
     "US dates"
    ],
    [
-    "S&P 500 / Nasdaq (Tue close)",
-    "7,257 / 24,026",
-    "+0.48% / +0.84%"
+    "S&P 500 / Nasdaq (Wed close)",
+    "7,258 / 24,063",
+    "+0.01% / +0.16%"
    ]
   ],
   "repoPath": [
@@ -797,10 +799,62 @@ window.DAY = {
    [
     "The Circuitry: WTI settles at $82.29, Brent at $90.75",
     "https://thecircuitry.to/article/oil-rises-as-wti-settles-at-8229-and-brent-at-9075-mxf7uxcc"
+   ],
+   [
+    "vlsi.kr: FOMC December 2026 (statement, dots, SEP)",
+    "https://www.vlsi.kr/en/fomc-december-2026-en/"
+   ],
+   [
+    "Eurasia Business News: Fed raises rates to 4.00–4.25%, 9 Dec 2026",
+    "https://eurasiabusinessnews.com/2026/12/09/stock-market-today-december-9-2026-fed-raises-rates-to-4-00-4-25-and-stocks-slip-as-warsh-speaks/"
+   ],
+   [
+    "Yahoo Finance (AP): How major US stock indexes fared, 9 Dec 2026",
+    "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html"
+   ],
+   [
+    "Saxo: Asia market quick take, 10 Dec 2026",
+    "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-10-december-2026-10122026"
+   ],
+   [
+    "Yahoo Finance: Futures rise after Nvidia files delayed 10-Q",
+    "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-nvidia-004018960.html"
+   ],
+   [
+    "StockTitan: Broadcom Q4 FY2026 results",
+    "https://www.stocktitan.net/news/AVGO/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-lwpc49w5bb65.html"
+   ],
+   [
+    "GuruFocus: Broadcom Q4 call highlights (FY27 AI guidance)",
+    "https://www.gurufocus.com/news/9249090/broadcom-inc-avgo-q4-2026-earnings-call-highlights-record-354-billion-revenue-ai-semiconductor-sales-surge-245-and-fy2027-ai-guidance-raised-to-125-billion"
+   ],
+   [
+    "HDFC Sky: Market close report, 9 Dec 2026",
+    "https://hdfcsky.com/news/market-close-report-today-december-9-2026-sensex-nifty-end-marginally-higher-ahead-of-fed-rate-decision"
+   ],
+   [
+    "Kotak Neo: Closing bell, 9 Dec 2026",
+    "https://www.kotakneo.com/news/market-news/closing-bell-9-december-2026-markets-witness-choppy-session-bse-sensex-and-nifty-50-end-in-green/"
+   ],
+   [
+    "Business Recorder (Reuters): Rupee ends flat, 9 Dec 2026",
+    "https://www.brecorder.com/news/40452806/indian-rupee-ends-flat-forward-premiums-slip-with-focus-turning-to-fed-decision"
+   ],
+   [
+    "PrimeXBT: Brent settles at $90.10",
+    "https://primexbt.com/news/brent-settles-0-7-lower-at-90-10-as-u-s-crude-build-outweighs-hormuz-tanker-atta/"
+   ],
+   [
+    "Nation Thailand: Brent falls 1.16% on 9 Dec",
+    "https://www.nationthailand.com/news/world/40074465"
+   ],
+   [
+    "The Reader: Asian markets after the Fed hike, 10 Dec 2026",
+    "https://thereader.ai/news/market/asian-markets-surge-after-us-fed-rate-hike-kospi-leads-with-250-jump-6b1a01d05f7d57f352b38f46"
    ]
   ],
   "chain": [
-   "Oil ~$91 (Iran war)",
+   "Oil ~$90 (Iran war)",
    "Import bill ↑ CAD ↑",
    "Rupee pressure",
    "CPI 6.09%",
@@ -812,147 +866,147 @@ window.DAY = {
  "mk": [
   {
    "l": "Markets",
-   "q": "How did US indices close on Tuesday 8 December?",
+   "q": "What did the Fed decide on 9 December 2026?",
    "o": [
-    "All fell more than 1%",
-    "All rose: S&P 500 +0.48%, Nasdaq +0.84%, Dow +0.63%",
-    "Only the Dow rose",
-    "They were closed"
+    "Held at 3.75–4.00%",
+    "Hiked 25 bp to 4.00–4.25%, unanimously (12–0)",
+    "Cut 25 bp",
+    "Hiked 50 bp"
    ],
    "a": 1,
-   "e": "A rebound after Monday's AI and chip sell-off, led by software and cybersecurity rather than chips."
+   "e": "It was the second hike of the cycle. October's meeting had two dissents, both wanting a hike."
   },
   {
    "l": "Markets",
-   "q": "Which group led Tuesday's US rebound?",
+   "q": "The Fed's new median dot for end-2027 is:",
    "o": [
-    "Semiconductors",
-    "Cybersecurity and software (SailPoint, Okta, CrowdStrike, Palo Alto)",
-    "Energy",
-    "Banks"
+    "4.1%, no more hikes",
+    "4.6%, implying two more 25 bp hikes",
+    "3.6%, implying cuts",
+    "5.5%"
    ],
    "a": 1,
-   "e": "Chips lagged: Nvidia −0.9%, Micron −1.9%. That rotation matters for semiconductor-test names like Teradyne."
+   "e": "It was 4.1% in September. 17 of 18 officials see rates higher than today by end-2027: a hawkish shift."
   },
   {
    "l": "Markets",
-   "q": "What is the market pricing for the Fed decision this week?",
+   "q": "How did the S&P 500 end on Fed day?",
    "o": [
-    "A 25 bp cut",
-    "About a 95% chance of a 25 bp hike to 4.00–4.25%",
-    "No change",
-    "A 50 bp cut"
+    "−2%",
+    "Flat (+0.01% at 7,258) after erasing a 1.4% intraday drop",
+    "+2%",
+    "−1.4%"
    ],
    "a": 1,
-   "e": "The Fed has turned from cuts to hikes because inflation has re-accelerated with oil. Watch the dot plot for 2027."
+   "e": "Markets had fully priced the hike. The dots caused the dip, and bargain-hunting in tech caused the recovery."
   },
   {
    "l": "Markets",
-   "q": "When will Indian investors know the Fed decision?",
+   "q": "Broadcom's AI semiconductor revenue in fiscal Q4 2026 was:",
    "o": [
-    "Wednesday 9 am IST",
-    "About 12:30 am IST on Thursday (Wednesday 2 pm Washington time)",
-    "Friday",
-    "It has already happened"
+    "$2.2 bn",
+    "$22.3 bn (+245% YoY)",
+    "$35.4 bn",
+    "$125 bn"
    ],
    "a": 1,
-   "e": "So Thursday's Indian open is the first session to react. US CPI follows on Thursday."
+   "e": "$35.4 bn was total revenue (+97%). It guided $26.0 bn of AI revenue for Q1, a read-across for AI test demand at Teradyne."
   },
   {
    "l": "Markets",
-   "q": "How did the Nifty and Sensex close on 8 December?",
+   "q": "What did Nvidia's delayed 10-Q disclose?",
    "o": [
-    "Both up more than 1%",
-    "Nifty +0.05% at 25,935; Sensex −0.08% at 84,407",
-    "Both down 1%",
-    "Nifty down 300 points"
+    "A share split",
+    "SEC/DOJ investigations into chip flows to restricted Chinese buyers, and a material weakness in internal controls",
+    "A dividend cut",
+    "A merger"
    ],
    "a": 1,
-   "e": "A flat expiry day: banks fell, consumer durables, realty and midcaps rose."
+   "e": "The shares still rose about 3% after hours because the filing removed the deadline risk. A good example of 'uncertainty is worse than bad news'."
   },
   {
    "l": "Markets",
-   "q": "Which Nifty level do analysts call the trigger for the next leg up?",
+   "q": "What is a 'material weakness' in internal controls?",
    "o": [
-    "24,000",
-    "A sustained move above 26,000",
-    "27,500",
-    "25,000"
+    "A sales decline",
+    "A deficiency that creates a reasonable possibility that a material misstatement of the financial statements won't be prevented or caught in time",
+    "A bond default",
+    "A tax dispute"
    ],
    "a": 1,
-   "e": "Support is cited at 25,500–25,800 (Religare)."
+   "e": "Auditors and investors take it seriously: it raises the risk of future restatements and usually costs a valuation discount until it is fixed."
   },
   {
    "l": "Markets",
-   "q": "The rupee on 8 December:",
+   "q": "Indian markets on 9 December:",
    "o": [
-    "Fell to a record low of 94",
-    "Rose 18 paise to 92.54 per dollar",
-    "Was unchanged",
-    "Fell 50 paise"
+    "Fell 1%",
+    "Nifty +0.11% to 25,963 and Sensex +0.13% to 84,512, led by IT",
+    "Were shut",
+    "Nifty fell below 25,500"
    ],
    "a": 1,
-   "e": "Foreign equity inflows (about $1.36 bn so far in December, per HDFC Sky) are supporting it despite a strong dollar."
+   "e": "The Nifty's third straight gain. Eternal (+6.2%) and HCL Tech (+3.0%) led."
   },
   {
    "l": "Markets",
-   "q": "Brent settled where on 8 December?",
+   "q": "Why can strong Broadcom results be a mixed signal for Indian equities?",
    "o": [
-    "$96.55",
-    "$90.75 (+0.96%)",
-    "$82.29",
-    "$60"
+    "They aren't related",
+    "They revive the AI trade, which can pull foreign money back to Korea and Taiwan, after India gained as the 'non-AI' market",
+    "They raise Indian interest rates",
+    "They lower oil prices"
    ],
    "a": 1,
-   "e": "$82.29 was WTI. $96.55 was the 2 December high. Oil is torn between tanker attacks (risk) and surplus forecasts for 2027."
+   "e": "Indian IT services can still benefit from AI spending. Watch foreign flows and the KOSPI versus Nifty spread."
   },
   {
    "l": "Markets",
-   "q": "Brent at $90.75 and WTI at $82.29 implies a Brent–WTI spread of about:",
+   "q": "Why did Brent fall on 9 December despite tanker incidents near Hormuz?",
    "o": [
-    "$2",
-    "$8.5",
-    "$15",
-    "$0"
+    "OPEC cut output",
+    "US crude inventories rose more than expected (+2.4 million barrels), and supply forecasts are ample",
+    "The Fed cut rates",
+    "China banned imports"
    ],
    "a": 1,
-   "e": "90.75 − 82.29 = $8.46. Brent is the benchmark for India's crude basket, so it is the one that drives India's import bill."
+   "e": "The EIA sees Brent averaging $85 in 2027, against about $96 this year. Settlement reports differ ($89.70–90.10)."
   },
   {
    "l": "Markets",
-   "q": "A rate hike by the Fed while the RBI is also hiking. The main channel to the rupee is:",
+   "q": "The Fed hiking while the US 10-year yield fell to about 4.97%. Most likely reading?",
    "o": [
-    "None",
-    "The rate differential: a higher US rate narrows India's yield advantage, which can pull debt flows out and weaken the rupee",
-    "Higher Indian exports immediately",
-    "Gold prices only"
+    "The market expects higher long-term inflation",
+    "The market believes tighter policy now will cool inflation and growth later, so long yields fall (a bull flattening)",
+    "An error",
+    "QE has started"
    ],
    "a": 1,
-   "e": "The RBI's 50 bp hike on 4 Dec partly offsets this. Equity inflows have been the bigger support recently."
+   "e": "Short yields rise or hold on hikes, long yields fall on credibility, so the curve flattens."
   },
   {
    "l": "Markets",
-   "q": "US 10-year Treasury yield is about 5%. For a 10-year bond with modified duration about 8, a further 25 bp rise means roughly:",
+   "q": "What data comes out in the US today (10 December)?",
    "o": [
-    "+2% price",
-    "−2% price",
-    "−8% price",
-    "No change"
+    "Jobs report",
+    "November CPI",
+    "GDP",
+    "Fed minutes"
    ],
    "a": 1,
-   "e": "−8 × 0.25% ≈ −2%. High yields also raise the discount rate for long-duration growth stocks."
+   "e": "A hot CPI supports the hawkish 2027 dots; a soft one revives 'one and done' hopes."
   },
   {
    "l": "Markets",
-   "q": "Why did Titan lead Nifty gainers on 8 December?",
+   "q": "The rupee on 9 December:",
    "o": [
-    "Results day",
-    "Buying in consumer durables and gold/jewellery stocks (Nifty Consumer Durables +2.3%)",
-    "A merger",
-    "It was added to the Sensex"
+    "Fell 1%",
+    "Was flat at about 92.53 per dollar",
+    "Rose to 90",
+    "Hit 95"
    ],
    "a": 1,
-   "e": "Rotation into domestic consumption names on a day banks were weak."
+   "e": "Dollar sales by a foreign bank were offset by outflows linked to an equity block deal."
   }
  ],
  "stocks": [
@@ -996,13 +1050,14 @@ window.DAY = {
    ],
    "shareNote": "E2W registration share, November 2026 (Vahan, via Entrackr).",
    "news": [
-    "Today (9 Dec): Nomura hosts a physical investor and analyst group meeting with Ather in Bengaluru (public information only).",
+    "9 Dec: Ather met investors at a Nomura group meeting in Bengaluru (public information only; no new disclosures reported).",
     "8 Dec: the stock hit a record high of about ₹2,029 intraday, up about 5%, on a flat market (MarketsMojo, single source and intraday: check the close). It is up roughly 199% over one year.",
     "Q2 FY27 (reported 26 Oct 2026): first-ever net profit of ₹1.26 cr against a ₹154 cr loss a year earlier.",
     "Revenue ₹1,464 cr (+63% YoY); wholesale volumes 93,211 (+42%); registrations 92,589 (+60%).",
     "Market share slipped to 15.1% in Q2 from 17.2% a year ago, and to 14.65% in November: demand is ahead of capacity.",
     "AURIC (Maharashtra) plant Phase 1 due in Q4 FY27 with 42,000 units/month, taking total capacity to about 77,000/month.",
-    "Stock more than tripled in a year: about ₹1,822 in late November (all-time high ₹1,840 on 4 Nov), market cap about ₹72,300 cr."
+    "Stock more than tripled in a year: about ₹1,822 in late November (all-time high ₹1,840 on 4 Nov), market cap about ₹72,300 cr.",
+    "Macro: the Fed's hawkish 2027 dots keep the dollar firm and the rupee near 92.5, which raises the cost of imported battery cells for EV makers."
    ],
    "pitch": [
     "What it does: a Bengaluru-based premium electric scooter and motorcycle maker. It designs its own vehicles, battery packs and software (AtherStack), runs the Ather Grid fast-charging network, and manufactures in Hosur. Products include the Rizta family scooter and the 450 performance series. It listed in May 2025.",
@@ -1125,7 +1180,7 @@ window.DAY = {
    "industry": "Automatic test equipment (ATE) tests chips before they ship. Teradyne's own target model raises the ATE market from about $9 bn to $12–14 bn, growing faster than overall semiconductor capex (ATE was about 8% of semi capex in Jan–Aug 2026). AI accelerators and HBM memory need much longer, more complex test times, which drives demand. The main rival is Advantest (Japan).",
    "share": null,
    "news": [
-    "7 Dec: TER fell about 5.9% to about $221.8 (prior close $235.60) in the chip sell-off (MarketBeat). On 8 Dec chips lagged the rebound (Nvidia −0.9%, Micron −1.9%). Broadcom's results this week are the next catalyst. Analyst consensus is 'Moderate Buy' with an average target of about $398 (MarketBeat).",
+    "9 Dec: Broadcom, a bellwether for AI chips, reported AI semiconductor revenue of $22.3 bn (+245% YoY) and guided $26.0 bn for next quarter. More AI chips need more test capacity, a direct read-across for Teradyne's Semiconductor Test business (about 82% of Q3 revenue). Nvidia's 10-Q filing removed a sector overhang. Earlier: TER fell about 5.9% to about $222 on 7 Dec in the chip sell-off (MarketBeat).",
     "Q3 2026 (28 Oct): revenue $1,306 M (+70% YoY); Semiconductor Test $1,072 M (+77%); Product Test $138 M; Robotics $96 M.",
     "Non-GAAP gross margin 59.1%, operating margin 31.6%, EPS $2.29 (+169%); free cash flow $227 M.",
     "Q4 guide: revenue $1.25–1.35 bn, EPS $1.95–2.25. FY26 is about $5.2 bn revenue (>60% growth) and about $9.41 EPS at the midpoint.",
@@ -1155,6 +1210,10 @@ window.DAY = {
     [
      "MarketBeat: TER shares down 5.9%",
      "https://www.marketbeat.com/instant-alerts/price-teradyne-nasdaq-ter-shares-down-59-whats-next-2026-12-07/"
+    ],
+    [
+     "StockTitan: Broadcom Q4 FY2026 results",
+     "https://www.stocktitan.net/news/AVGO/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-lwpc49w5bb65.html"
     ]
    ]
   },
@@ -1203,7 +1262,8 @@ window.DAY = {
     "Q2 FY27 (28 Oct): revenue ₹17,103 cr (+44%), EBITDA ₹2,219 cr (13.0% margin, +30 bp), PAT ₹1,377 cr (+52%); volumes 1.9 million (+27%).",
     "Outgrowing the industry: domestic ICE 2W +16% vs industry +10%; EV 2W +129% vs +84%; 3W +47% vs +26%.",
     "Demerging TVS Credit (consumer finance) into a separately listed company, shareholders getting shares pro rata, appointed date July 2027 (8–10 months, subject to NCLT).",
-    "One broker (Mata Securities, 27 Nov) has a BUY with a ₹5,550 target (49x FY28E EPS of ₹113.37) against a then price of about ₹4,550. Single source; check live price."
+    "One broker (Mata Securities, 27 Nov) has a BUY with a ₹5,550 target (49x FY28E EPS of ₹113.37) against a then price of about ₹4,550. Single source; check live price.",
+    "Macro: the Fed's hawkish 2027 dots keep the dollar firm and the rupee near 92.5, which raises the cost of imported battery cells for EV makers."
    ],
    "pitch": [
     "What it does: India's third-largest two-wheeler maker and the leader in electric two-wheelers (iQube), plus motorcycles (Apache, Raider), scooters (Jupiter, Ntorq), three-wheelers, a big export business and the Norton premium brand.",
@@ -1234,124 +1294,124 @@ window.DAY = {
  ],
  "sk": [
   {
-   "s": "ather",
-   "q": "What did Ather's stock do on 8 December?",
+   "s": "teradyne",
+   "q": "Why are Broadcom's results relevant to Teradyne?",
    "o": [
-    "Fell 5%",
-    "Hit a record high, around ₹2,029 intraday (up about 5%)",
-    "Was suspended",
-    "Was flat"
+    "Broadcom owns Teradyne",
+    "Every AI chip (custom accelerators, networking) must be tested; higher AI chip volumes and complexity mean more demand for Teradyne's testers",
+    "They compete in robots",
+    "No link"
    ],
    "a": 1,
-   "e": "It moved on a flat market day. The 1-year gain is about 199%, so valuation is the bear case to prepare for in interviews."
-  },
-  {
-   "s": "ather",
-   "q": "Ather's Q2 FY27 was its first quarter with:",
-   "o": [
-    "Revenue over ₹10,000 cr",
-    "A net profit (₹1.26 cr)",
-    "A dividend",
-    "Exports above 50%"
-   ],
-   "a": 1,
-   "e": "The first-ever net profit, against a ₹154 cr loss a year earlier, on revenue of ₹1,464 cr (+63%)."
-  },
-  {
-   "s": "ather",
-   "q": "Ather's AURIC plant Phase 1 adds about how much capacity?",
-   "o": [
-    "5,000 units/month",
-    "42,000 units/month (total about 77,000)",
-    "1 lakh/month",
-    "None"
-   ],
-   "a": 1,
-   "e": "Due in Q4 FY27. Capacity is the main constraint on market share, which slipped to 14.65% in November."
+   "e": "Broadcom's AI revenue rose 245% to $22.3 bn, with $26.0 bn guided for next quarter. Teradyne's Semiconductor Test business grew 77% in Q3."
   },
   {
    "s": "teradyne",
-   "q": "Roughly where did TER trade after the 7 December fall?",
+   "q": "Teradyne's Q4 2026 revenue guidance is:",
    "o": [
-    "$400",
-    "About $222",
-    "$150",
-    "$300"
+    "$5.2 bn",
+    "$1.25–1.35 bn",
+    "$0.5 bn",
+    "$3 bn"
    ],
    "a": 1,
-   "e": "Down about 5.9% from $235.60. The analyst consensus target is about $398, so the gap shows how sentiment-driven the stock is."
+   "e": "$5.2 bn is the FY26 total. Q4 EPS is guided at $1.95–2.25."
   },
   {
    "s": "teradyne",
-   "q": "Which segment is most of Teradyne's revenue?",
+   "q": "Which risk to a Teradyne pitch does the Nvidia 10-Q highlight?",
    "o": [
-    "Robotics",
-    "Semiconductor Test ($1,072 M of $1,306 M in Q3)",
-    "Product Test",
-    "Software"
+    "Robot recalls",
+    "Export-control and China exposure in the AI chip supply chain",
+    "Rising oil",
+    "India tariffs"
    ],
    "a": 1,
-   "e": "AI accelerators and HBM memory need more complex testing, which drives the demand."
+   "e": "Restrictions on chip flows to China can reduce demand for test equipment there, so mention it as a key risk in your pitch."
+  },
+  {
+   "s": "ather",
+   "q": "How does a stronger dollar affect EV makers like Ather?",
+   "o": [
+    "No effect",
+    "It raises the rupee cost of imported battery cells, a big part of the bill of materials, squeezing margins unless prices rise",
+    "It boosts exports only",
+    "It lowers interest rates"
+   ],
+   "a": 1,
+   "e": "Localising cells (PLI-ACC scheme) reduces this risk over time."
+  },
+  {
+   "s": "ather",
+   "q": "Ather's November 2026 EV market share was:",
+   "o": [
+    "26.24%",
+    "14.65% (third)",
+    "5%",
+    "40%"
+   ],
+   "a": 1,
+   "e": "TVS 26.24%, Bajaj 23.41%. Capacity, through AURIC Phase 1 in Q4 FY27, is the main bottleneck."
   },
   {
    "s": "tvs",
-   "q": "TVS Motor's November 2026 total sales were:",
+   "q": "TVS's Q2 FY27 PAT and growth were:",
    "o": [
-    "400,526",
-    "581,063 (+12%)",
+    "₹1,377 cr (+52%)",
+    "₹190 cr",
+    "₹2,219 cr",
+    "₹44 cr"
+   ],
+   "a": 0,
+   "e": "₹2,219 cr was EBITDA (13.0% margin). Revenue was ₹17,103 cr (+44%)."
+  },
+  {
+   "s": "tvs",
+   "q": "TVS's November exports were:",
+   "o": [
     "58,950",
-    "172,522"
+    "172,522 (+16%)",
+    "400,526",
+    "25,953"
    ],
    "a": 1,
-   "e": "400,526 = domestic 2W; 58,950 = EV 2W; 172,522 = exports."
-  },
-  {
-   "s": "tvs",
-   "q": "TVS's share of India's electric two-wheeler market in November 2026 was about:",
-   "o": [
-    "14.65%",
-    "26.24% (leader)",
-    "5.67%",
-    "50%"
-   ],
-   "a": 1,
-   "e": "Bajaj 23.41%, Ather 14.65%. TVS uses ICE profits to fund its EV push."
+   "e": "Exports help diversify demand, mainly to Africa, Latin America and Southeast Asia. A weaker rupee also lifts their rupee value."
   },
   {
    "s": "kajaria",
-   "q": "Why is the Kajaria–Morbi price gap narrowing?",
+   "q": "Kajaria's Q2 FY27 EBITDA margin was:",
    "o": [
-    "Kajaria cut prices",
-    "Morbi makers raised prices about 35–40% (gas and costs) while Kajaria raised 12–13%",
-    "Government price caps",
-    "Imports"
+    "17.0%",
+    "19.51%",
+    "13%",
+    "25%"
    ],
    "a": 1,
-   "e": "The gap fell from about 40% to 20–25%, which helps branded players win share."
+   "e": "It was 17.94% a year earlier. Management guides exit margins of about 19.5%."
+  },
+  {
+   "s": "kajaria",
+   "q": "Kajaria's capacity plan is to go from about 88 MSM to about:",
+   "o": [
+    "90 MSM",
+    "110 MSM",
+    "200 MSM",
+    "60 MSM"
+   ],
+   "a": 1,
+   "e": "The Srikalahasti expansion was raised to 12.5 MSM, due by June 2027."
   },
   {
    "s": "varmora",
-   "q": "Where is Varmora's new tile plant?",
+   "q": "Varmora's IPO was priced at:",
    "o": [
-    "Morbi",
-    "Tezpur, Assam (Allemby Ceramics), the first major tile plant in Northeast India",
-    "Chennai",
-    "Abroad"
+    "₹155",
+    "₹148 (it listed at ₹155, +4.7%)",
+    "₹708",
+    "₹245"
    ],
    "a": 1,
-   "e": "Being close to the Northeast market saves freight on heavy tiles."
-  },
-  {
-   "s": "varmora",
-   "q": "Varmora's Q2 FY27 EBITDA margin was:",
-   "o": [
-    "9%",
-    "17.0% (+226 bp)",
-    "25%",
-    "19.5%"
-   ],
-   "a": 1,
-   "e": "19.5% is Kajaria's exit-margin guidance. Varmora's PAT tripled to ₹44 cr."
+   "e": "₹708 cr was the issue size; ₹245 cr of the fresh money is for debt repayment."
   }
  ]
 };
