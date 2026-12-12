@@ -1,9 +1,9 @@
 /* Daily content for the Finance Drills page. */
 window.DAY = {
- "date": "Friday, 11 December 2026",
+ "date": "Saturday, 12 December 2026",
  "ticker": [
-  "Nifty 25,719 (−0.94%) · Sensex 83,840 (−0.80%) (Thu close)",
-  "S&P 500 7,047 (−2.9%) · Dow −1,587 · US CPI 3.7% · Fed 4.00–4.25% · USD/INR ~92.67"
+  "Nifty 25,922 (+0.79%) · Sensex 84,605 (+0.91%) (Fri close)",
+  "Brent $84.77 (−6%) · S&P 500 7,066 · Fed 4.00–4.25% · USD/INR ~92.35"
  ],
  "tracked": [
   "ather",
@@ -12,441 +12,442 @@ window.DAY = {
   "teradyne",
   "tvs"
  ],
- "asof": "US close on Thu 10 Dec; Indian close on Thu 10 Dec; built at about 8 am IST on 11 Dec, before the Indian open. Sections 1–10 below were verified on 7 Dec; today's update at the top supersedes them where they differ.",
+ "asof": "Week-end edition: US close on Fri 11 Dec; Indian close on Fri 11 Dec; built at about 8 am IST on 12 Dec. Markets are shut until Monday. Sections 1–10 below were verified on 7 Dec; today's update at the top supersedes them where they differ (notably oil).",
  "ib": [
   {
-   "l": "Fundamentals",
-   "q": "Under Ind AS 16's revaluation model, an upward revaluation of land goes to:",
+   "l": "M&A process",
+   "q": "What is a working capital 'peg' in a share purchase agreement?",
    "o": [
-    "Revenue",
-    "Other comprehensive income (revaluation surplus in equity), not profit",
-    "Cash flow from operations",
-    "Goodwill"
+    "A cap on debt",
+    "A normal level of NWC agreed in the deal; the price adjusts up or down if NWC at closing is above or below it",
+    "A tax rule",
+    "An earn-out"
    ],
    "a": 1,
-   "e": "It raises book value but not EPS. Analysts often strip revaluation surplus out when comparing ROE and P/B."
+   "e": "It stops the seller from draining working capital (collecting receivables, stretching payables) before closing. Usually set from a trailing 12-month average."
   },
   {
-   "l": "Fundamentals",
-   "q": "Translating a foreign subsidiary's accounts into rupees creates an FX difference. Where does it go?",
-   "o": [
-    "P&L",
-    "OCI (foreign currency translation reserve)",
-    "Capex",
-    "Deferred tax only"
-   ],
-   "a": 1,
-   "e": "It recycles to P&L only when the subsidiary is sold. Transaction FX gains and losses, on receivables for example, do go through P&L."
-  },
-  {
-   "l": "Fundamentals",
-   "q": "A company owns 80% of a subsidiary. Its consolidated income statement shows:",
-   "o": [
-    "Only 80% of revenue",
-    "100% of revenue and costs, then splits net income between owners of the parent and non-controlling interest",
-    "Only dividends received",
-    "Nothing"
-   ],
-   "a": 1,
-   "e": "EPS uses NI attributable to the parent. That's why minority interest is added in the EV bridge."
-  },
-  {
-   "l": "Fundamentals",
-   "q": "NI ₹100 cr, 50 cr shares. Buys back 10 cr shares at ₹20 using cash earning 5% pre-tax (tax 25%). New EPS?",
-   "o": [
-    "₹2.00",
-    "About ₹2.31",
-    "₹2.50",
-    "₹1.85"
-   ],
-   "a": 1,
-   "e": "Lost interest = 200 × 5% × 0.75 = ₹7.5 cr, so NI = ₹92.5 cr over 40 cr shares = ₹2.31. A buyback is accretive when the earnings yield (10% here, at P/E 10x) beats the after-tax return on cash."
-  },
-  {
-   "l": "Fundamentals",
-   "q": "A 1:2 stock split (each share becomes two). Effect on market cap and EPS?",
-   "o": [
-    "Market cap doubles",
-    "Market cap unchanged (in theory); share count doubles, EPS and price halve",
-    "EPS doubles",
-    "Cash falls"
-   ],
-   "a": 1,
-   "e": "No value change, just more, cheaper shares. Restate per-share history for comparability."
-  },
-  {
-   "l": "Fundamentals",
-   "q": "In India, a bonus issue:",
-   "o": [
-    "Raises cash",
-    "Moves reserves into share capital and issues free shares pro rata; no cash changes hands",
-    "Is a dividend paid in cash",
-    "Reduces equity"
-   ],
-   "a": 1,
-   "e": "Like a split economically. Total equity is unchanged; only its composition changes."
-  },
-  {
-   "l": "Corporate finance",
-   "q": "Share price ₹100. Rights issue: 1 new share for every 4 held, at ₹80. Theoretical ex-rights price (TERP)?",
-   "o": [
-    "₹96",
-    "₹90",
-    "₹80",
-    "₹100"
-   ],
-   "a": 0,
-   "e": "TERP = (4 × 100 + 1 × 80) / 5 = ₹96. Shareholders who take up their rights lose no value. Those who don't should sell the rights."
-  },
-  {
-   "l": "Valuation basics",
-   "q": "What distinguishes tangible book value from book value?",
-   "o": [
-    "Nothing",
-    "Tangible BV excludes goodwill and intangibles, a stricter measure of loss-absorbing capital",
-    "It includes off-balance-sheet items",
-    "It uses market prices"
-   ],
-   "a": 1,
-   "e": "Used for banks and acquisitive companies. P/TBV is common in bank M&A."
-  },
-  {
-   "l": "Valuation basics",
-   "q": "ROIC versus ROE: which is true?",
+   "l": "M&A process",
+   "q": "Locked-box versus completion accounts. Which is correct?",
    "o": [
     "They're identical",
-    "ROIC = NOPAT / invested capital (debt + equity), capital-structure neutral; ROE = NI / equity, inflated by leverage",
-    "ROE ignores net income",
-    "ROIC includes interest expense"
+    "Locked box fixes the price on a past balance sheet date, with no leakage allowed after it; completion accounts adjust the price after closing based on actual closing figures",
+    "Locked box is only for IPOs",
+    "Completion accounts never adjust"
    ],
    "a": 1,
-   "e": "Compare ROIC with WACC to judge value creation. Compare ROE with the cost of equity."
+   "e": "Locked box gives price certainty and is seller-friendly, common in PE exits. Completion accounts give the buyer more protection."
+  },
+  {
+   "l": "M&A process",
+   "q": "A deal is on a 'cash-free, debt-free' basis. This means:",
+   "o": [
+    "The buyer gets the cash too",
+    "The headline price is EV; the seller keeps cash and repays debt, so equity price = EV − net debt (and debt-like items)",
+    "No debt allowed afterwards",
+    "The buyer pays in shares"
+   ],
+   "a": 1,
+   "e": "The fights are over what counts as 'debt-like' and 'cash' (trapped cash, minimum cash)."
+  },
+  {
+   "l": "M&A process",
+   "q": "Which item is often treated as debt-like in the EV-to-equity bridge of an SPA?",
+   "o": [
+    "Inventory",
+    "Unfunded pension obligations, deferred consideration from earlier deals and declared but unpaid dividends",
+    "Trade payables at normal levels",
+    "Share capital"
+   ],
+   "a": 1,
+   "e": "Each one reduces the equity price. Normal trade payables sit in working capital instead."
+  },
+  {
+   "l": "M&A process",
+   "q": "W&I (warranty and indemnity) insurance:",
+   "o": [
+    "Protects lenders",
+    "Covers losses from breaches of the seller's warranties, so the seller can exit cleanly and the buyer still has recourse",
+    "Is a government guarantee",
+    "Insures share prices"
+   ],
+   "a": 1,
+   "e": "Common in PE sales, where funds want to return money to LPs without big holdbacks."
+  },
+  {
+   "l": "M&A process",
+   "q": "Why put part of the price into escrow or a holdback?",
+   "o": [
+    "To pay fees",
+    "To secure the buyer's indemnity claims after closing",
+    "For tax",
+    "To fund capex"
+   ],
+   "a": 1,
+   "e": "Typically 5–15% for 12–24 months. W&I insurance can reduce or replace it."
+  },
+  {
+   "l": "M&A process",
+   "q": "Warranty versus indemnity in an SPA:",
+   "o": [
+    "Same thing",
+    "A warranty is a factual statement whose breach needs a claim (and proof of loss); an indemnity is a promise to reimburse a specific known risk pound for pound (e.g. a tax dispute)",
+    "Indemnities are unenforceable",
+    "Warranties apply only to buyers"
+   ],
+   "a": 1,
+   "e": "Known issues from diligence are usually covered by specific indemnities."
+  },
+  {
+   "l": "M&A process",
+   "q": "An exclusivity clause in a term sheet or LOI means:",
+   "o": [
+    "The deal must close",
+    "The seller won't negotiate with other bidders for a set period, giving the buyer time for diligence",
+    "The buyer can't walk away",
+    "The price is final"
+   ],
+   "a": 1,
+   "e": "It is usually binding even when the rest of the LOI isn't."
+  },
+  {
+   "l": "M&A process",
+   "q": "A quality of earnings (QoE) report focuses on:",
+   "o": [
+    "Brand quality",
+    "Whether reported EBITDA is sustainable: normalising one-offs, owner costs, run-rate adjustments and working capital",
+    "Product quality",
+    "Legal compliance"
+   ],
+   "a": 1,
+   "e": "Buyers apply the multiple to QoE-adjusted EBITDA, so every add-back is negotiated."
+  },
+  {
+   "l": "M&A process",
+   "q": "Why does a seller commission vendor due diligence (VDD)?",
+   "o": [
+    "Required by law",
+    "To speed up an auction: bidders rely on one independent report, which reduces surprises and gives the seller control of the narrative",
+    "To avoid tax",
+    "To set the debt"
+   ],
+   "a": 1,
+   "e": "Buyers usually get reliance on the report from the provider, often through their lenders."
+  },
+  {
+   "l": "India M&A",
+   "q": "Since 2024, India's Competition Commission (CCI) also reviews deals above a deal-value threshold of:",
+   "o": [
+    "₹200 crore",
+    "₹2,000 crore (if the target has substantial business operations in India)",
+    "₹20,000 crore",
+    "No threshold"
+   ],
+   "a": 1,
+   "e": "It was added so that acquisitions of asset-light tech firms with small revenues but high value don't escape review."
+  },
+  {
+   "l": "India M&A",
+   "q": "Indian listed-company mergers are usually done through:",
+   "o": [
+    "A tender offer",
+    "A scheme of arrangement approved by shareholders, creditors, the stock exchanges/SEBI and the NCLT",
+    "An IPO",
+    "A board resolution only"
+   ],
+   "a": 1,
+   "e": "The swap ratio is backed by a registered valuer's report and a fairness opinion. It takes months."
   },
   {
    "l": "Valuation basics",
-   "q": "ROIC 15% and a reinvestment rate (net investment / NOPAT) of 40%. Sustainable NOPAT growth?",
+   "q": "For capital-intensive businesses, analysts sometimes prefer EV / (EBITDA − capex) because:",
    "o": [
-    "6%",
-    "15%",
-    "40%",
-    "9%"
+    "It's easier",
+    "EBITDA ignores the heavy reinvestment needed to sustain the business",
+    "Capex is always zero",
+    "Regulators require it"
+   ],
+   "a": 1,
+   "e": "Two companies at the same EV/EBITDA can be very different if one must spend 60% of EBITDA on capex."
+  },
+  {
+   "l": "Valuation basics",
+   "q": "Convertible preferred shares that are deep in the money should be treated in the equity value as:",
+   "o": [
+    "Debt",
+    "Converted into common shares (added to the diluted share count)",
+    "Ignored",
+    "Cash"
+   ],
+   "a": 1,
+   "e": "Out of the money, treat them like preferred or debt at their liquidation value. Never count them both ways."
+  },
+  {
+   "l": "Comps",
+   "q": "Which is the best basis for selecting trading comparables?",
+   "o": [
+    "Same city",
+    "Similar business model, end markets, growth, margins, size and geography",
+    "Same auditor",
+    "Same share price"
+   ],
+   "a": 1,
+   "e": "Then cross-check against two or three of the most similar 'core' comps."
+  },
+  {
+   "l": "Comps",
+   "q": "Why do bankers often prefer forward (NTM) multiples?",
+   "o": [
+    "They're higher",
+    "Valuation is forward-looking, and forward numbers smooth out one-offs from past years",
+    "Required by SEBI",
+    "History is unavailable"
+   ],
+   "a": 1,
+   "e": "Show both LTM and NTM. Forward numbers rely on consensus estimates, which can be stale."
+  },
+  {
+   "l": "Comps",
+   "q": "Why use the median rather than the mean of a comps set?",
+   "o": [
+    "Tradition",
+    "The median is less distorted by outliers (e.g. one comp at 80x P/E)",
+    "The mean is illegal",
+    "Same thing"
+   ],
+   "a": 1,
+   "e": "Show the 25th–75th percentile range for the valuation."
+  },
+  {
+   "l": "Comps",
+   "q": "Comparing P/E across countries is tricky mainly because:",
+   "o": [
+    "Currency only",
+    "Different tax rates, accounting standards, interest rates and growth all affect P/E; EV/EBIT or EV/EBITDA is cleaner",
+    "P/E isn't used abroad",
+    "Shares differ"
+   ],
+   "a": 1,
+   "e": "Even within India, different effective tax rates (old vs new regime, SEZ benefits) distort P/E."
+  },
+  {
+   "l": "Comps",
+   "q": "How do you value a company with negative EBITDA?",
+   "o": [
+    "You can't",
+    "Use EV/Revenue, forward multiples (year when profitable, discounted back), or a DCF",
+    "Use P/E",
+    "Use P/B only"
+   ],
+   "a": 1,
+   "e": "Show the path to profitability. Many recent Indian new-age IPOs were priced on EV/Revenue or forward multiples."
+  },
+  {
+   "l": "Sector: SaaS",
+   "q": "Rule of 40: revenue growth 30%, FCF margin 15%. Score?",
+   "o": [
+    "15",
+    "45",
+    "30",
+    "2"
+   ],
+   "a": 1,
+   "e": "Growth + margin = 45, above 40, which suggests a healthy balance between growth and profitability. It's a screening rule, not a valuation."
+  },
+  {
+   "l": "Sector: SaaS",
+   "q": "LTV = ARPU ₹1,200 per year × gross margin 70% ÷ annual churn 20%. With CAC of ₹1,400, the LTV/CAC is:",
+   "o": [
+    "1x",
+    "3x",
+    "6x",
+    "0.5x"
+   ],
+   "a": 1,
+   "e": "LTV = 840 / 0.2 = ₹4,200; 4,200 / 1,400 = 3x. A rule of thumb is 3x or above, with CAC payback under 12–18 months."
+  },
+  {
+   "l": "Sector: SaaS",
+   "q": "Net revenue retention (NRR) of 120% means:",
+   "o": [
+    "20% of customers left",
+    "Revenue from last year's customers grew 20% after churn, downgrades and upsell",
+    "New customers added 20%",
+    "Gross margin is 120%"
+   ],
+   "a": 1,
+   "e": "NRR above 100% means growth even with zero new customers. It's a key premium-multiple driver."
+  },
+  {
+   "l": "Sector: Banks",
+   "q": "Net interest income ₹30 cr; average earning assets ₹1,000 cr. Net interest margin?",
+   "o": [
+    "30%",
+    "3%",
+    "0.3%",
+    "33%"
+   ],
+   "a": 1,
+   "e": "NIM = NII / average interest-earning assets. Rate hikes help banks with more floating-rate assets until deposit costs catch up."
+  },
+  {
+   "l": "Sector: Banks",
+   "q": "Why does an Indian bank's CASA ratio matter?",
+   "o": [
+    "It's a capital ratio",
+    "Current and savings deposits are low-cost funding, so a higher CASA usually means lower cost of funds and a better NIM",
+    "It measures NPAs",
+    "It's the dividend payout"
+   ],
+   "a": 1,
+   "e": "In a rising-rate cycle, CASA customers drift to term deposits, which pushes up funding costs."
+  },
+  {
+   "l": "Sector: Banks",
+   "q": "Gross NPA ₹5 cr; provisions ₹3.5 cr. Provision coverage ratio and net NPA?",
+   "o": [
+    "70%; ₹1.5 cr",
+    "30%; ₹3.5 cr",
+    "50%; ₹2.5 cr",
+    "70%; ₹3.5 cr"
    ],
    "a": 0,
-   "e": "g = ROIC × reinvestment rate = 15% × 40% = 6%. Growth has to be paid for with reinvestment."
+   "e": "PCR = 3.5/5 = 70%; NNPA = 5 − 3.5 = ₹1.5 cr. Higher PCR means more cushion against losses on bad loans."
   },
   {
-   "l": "Valuation basics",
-   "q": "Value-driver formula: NOPAT next year ₹100 cr, g 5%, ROIC on new investment 10%, WACC 9%. Terminal value?",
+   "l": "Sector: NBFCs",
+   "q": "What is ALM mismatch risk for an NBFC?",
    "o": [
-    "₹2,500 cr",
-    "₹1,250 cr",
-    "₹1,111 cr",
-    "₹2,000 cr"
+    "Asset-light model",
+    "Funding long-term loans with short-term borrowings (e.g. commercial paper), which creates refinancing risk if markets freeze",
+    "A tax mismatch",
+    "A FX mismatch only"
    ],
    "a": 1,
-   "e": "TV = NOPAT × (1 − g/ROIC) / (WACC − g) = 100 × 0.5 / 0.04 = ₹1,250 cr. It ties growth to the reinvestment it needs."
+   "e": "The IL&FS (2018) crisis is the classic Indian example."
   },
   {
-   "l": "Valuation basics",
-   "q": "If ROIC on new investment equals WACC, faster growth:",
+   "l": "Sector: Insurance",
+   "q": "A general insurer's combined ratio of 105% means:",
    "o": [
-    "Always adds value",
-    "Adds no value: the return only covers the cost of capital",
-    "Destroys value",
-    "Doubles value"
+    "Profitable underwriting",
+    "Claims plus expenses exceed premiums: an underwriting loss, which must be covered by investment income",
+    "Solvency is 105%",
+    "Growth of 5%"
    ],
    "a": 1,
-   "e": "Growth creates value only when ROIC > WACC. Below WACC, growing faster destroys value."
+   "e": "Below 100% means an underwriting profit. Higher interest rates make investment income more important."
   },
   {
-   "l": "Valuation basics",
-   "q": "Adjusted present value (APV) values a firm as:",
+   "l": "Sector: Real estate",
+   "q": "Why do property developers and REITs often trade at a discount to NAV?",
    "o": [
-    "Equity minus debt",
-    "Unlevered firm value plus the PV of financing side effects (mainly interest tax shields)",
-    "EBITDA × multiple",
-    "Book value"
-   ],
-   "a": 1,
-   "e": "Useful when the capital structure changes over time, as in LBOs, where a constant-WACC DCF is awkward."
-  },
-  {
-   "l": "Valuation basics",
-   "q": "Unlevered value ₹1,000 cr; permanent debt ₹400 cr; tax 25%. APV (ignoring distress costs)?",
-   "o": [
-    "₹1,000 cr",
-    "₹1,100 cr",
-    "₹1,400 cr",
-    "₹1,025 cr"
-   ],
-   "a": 1,
-   "e": "PV of a perpetual tax shield = t × D = 25% × 400 = ₹100 cr, so APV = ₹1,100 cr."
-  },
-  {
-   "l": "Valuation basics",
-   "q": "Why add a size premium to the cost of equity for a small private company?",
-   "o": [
-    "Regulation",
-    "Small firms historically showed higher returns and risk than CAPM predicts, so a build-up method adds a premium",
-    "They have lower beta",
+    "Errors",
+    "Execution and approval risk, leverage, holding-company structure and liquidity; markets haircut NAV estimates",
+    "NAV is always too low",
     "Tax"
    ],
    "a": 1,
-   "e": "It's debated, but common in valuation practice alongside company-specific risk premiums."
+   "e": "NAV = PV of project cash flows plus land value minus net debt. The discount narrows in up-cycles."
   },
   {
-   "l": "Valuation basics",
-   "q": "DLOM in a private-company valuation stands for:",
+   "l": "Sector: Cement",
+   "q": "EV ₹75,000 cr; capacity 50 MTPA. EV per tonne of capacity?",
    "o": [
-    "Debt limit on margin",
-    "Discount for lack of marketability: shares that can't easily be sold are worth less than listed equivalents",
-    "Dividend levy",
-    "Deferred loss"
+    "₹1,500",
+    "₹15,000",
+    "₹150",
+    "₹1.5 lakh"
    ],
    "a": 1,
-   "e": "Typical DLOMs are 10–30%, depending on how long until an exit."
+   "e": "₹7.5 × 10¹¹ / 5 × 10⁷ tonnes = ₹15,000 per tonne. Compared with replacement cost per tonne, it signals whether to build or buy."
   },
   {
-   "l": "Valuation basics",
-   "q": "A minority-interest discount is the mirror image of a:",
+   "l": "Sector: Telecom",
+   "q": "Which metric best captures pricing power for Indian telcos?",
    "o": [
-    "Liquidity premium",
-    "Control premium",
-    "Tax shield",
-    "Size premium"
+    "Store count",
+    "ARPU (average revenue per user)",
+    "Capex only",
+    "P/B"
    ],
    "a": 1,
-   "e": "A minority stake can't direct strategy or cash flows, so it's worth less per share than control."
+   "e": "Tariff hikes flow straight into ARPU and EBITDA. Valuations use EV/EBITDA with spectrum liabilities treated as debt."
   },
   {
-   "l": "Equity research",
-   "q": "Target price ₹1,200, current price ₹1,000, expected dividend ₹20. Expected 12-month total return?",
+   "l": "Sector: Utilities",
+   "q": "A regulated power transmission company is often valued on:",
    "o": [
-    "20%",
-    "22%",
-    "2%",
-    "12%"
+    "EV/Sales",
+    "Regulated equity base × allowed RoE (DCF/DDM), since returns are set by the regulator",
+    "P/B only for banks",
+    "Growth multiples"
    ],
    "a": 1,
-   "e": "(1,200 − 1,000 + 20) / 1,000 = 22%. Brokers rate BUY when this exceeds a threshold, often 10–15%."
+   "e": "Bond-like stability, so these stocks are sensitive to interest rates, like Thursday's moves in power-equipment names."
   },
   {
-   "l": "ECM",
-   "q": "What is a greenshoe option in an IPO?",
+   "l": "Sector: Oil & gas",
+   "q": "Upstream oil companies are often compared on:",
    "o": [
-    "A discount for retail",
-    "An over-allotment option (usually up to 15% more shares) that lets the stabilising agent support the price after listing",
-    "A lock-up",
-    "A dividend"
+    "Store sales",
+    "EV per barrel of oil equivalent of reserves (EV/boe) and EV/EBITDAX",
+    "CASA",
+    "RevPAR"
    ],
    "a": 1,
-   "e": "If the price falls, the bank buys shares in the market to cover the short. If it rises, it exercises the option."
+   "e": "Reserve quality (proved vs probable), lifting costs and the oil price deck drive value. Brent's 6% fall on Friday hits upstream names like ONGC."
   },
   {
-   "l": "ECM",
-   "q": "In India, anchor investors in an IPO have shares locked in:",
+   "l": "Sector: Hotels",
+   "q": "Average daily rate ₹8,000; occupancy 70%. RevPAR?",
    "o": [
-    "None",
-    "50% for 30 days and 50% for 90 days after allotment",
-    "1 year",
-    "5 years"
+    "₹8,000",
+    "₹5,600",
+    "₹11,400",
+    "₹2,400"
    ],
    "a": 1,
-   "e": "SEBI extended the lock-in for the remaining 50% to 90 days in 2022, to limit early selling."
+   "e": "RevPAR = ADR × occupancy, the key revenue KPI for hotels. Indian hotel stocks re-rated as RevPAR rose post-COVID."
   },
   {
-   "l": "ECM",
-   "q": "Why are IPOs often priced at a discount to fair value ('underpricing')?",
+   "l": "Sector: Retail",
+   "q": "Why do analysts focus on same-store sales growth (SSSG) for retailers?",
    "o": [
-    "Mistakes",
-    "To ensure demand and a good debut, compensate investors for information asymmetry, and build after-market support",
-    "Regulation",
-    "Taxes"
+    "It's required",
+    "It strips out growth from new stores, showing underlying demand and productivity",
+    "It measures margins",
+    "It's the same as revenue growth"
    ],
    "a": 1,
-   "e": "The cost falls on the selling shareholders ('money left on the table'), but a broken issue is worse."
+   "e": "Strong total growth with weak SSSG means the retailer is just adding stores, which is a warning sign."
   },
   {
-   "l": "ECM",
-   "q": "A QIP (qualified institutions placement) in India is:",
+   "l": "Sector: Pharma",
+   "q": "rNPV in biotech or pharma valuation means:",
    "o": [
-    "A retail IPO",
-    "A fast equity raise by a listed company from qualified institutional buyers only, priced off a formula floor based on recent prices",
-    "A bond",
-    "A rights issue"
+    "Revenue NPV",
+    "Risk-adjusted NPV: each drug's cash flows are weighted by its probability of success at each trial phase",
+    "Real NPV after inflation",
+    "Return on NPV"
    ],
    "a": 1,
-   "e": "It's quick because there is no pre-issue SEBI filing. Banks and NBFCs use it often to raise growth capital."
-  },
-  {
-   "l": "ECM",
-   "q": "Offer for sale (OFS) versus fresh issue in an IPO:",
-   "o": [
-    "Both raise money for the company",
-    "OFS proceeds go to selling shareholders; a fresh issue raises money for the company",
-    "OFS is debt",
-    "Identical"
-   ],
-   "a": 1,
-   "e": "Investors look at the mix. A heavy OFS can signal promoters or PE cashing out, as in Varmora's ₹388 cr OFS."
-  },
-  {
-   "l": "DCM",
-   "q": "Why would a company issue a convertible bond instead of straight debt?",
-   "o": [
-    "Higher coupon",
-    "Lower coupon in exchange for an equity option; potential dilution only if the stock rises",
-    "No dilution ever",
-    "Required by banks"
-   ],
-   "a": 1,
-   "e": "Popular with growth companies and when volatility is high, because the option is worth more."
-  },
-  {
-   "l": "DCM",
-   "q": "Credit spreads widen by 100 bp on a bond with duration 5. Approximate price change?",
-   "o": [
-    "+5%",
-    "−5%",
-    "−1%",
-    "0%"
-   ],
-   "a": 1,
-   "e": "−duration × Δspread = −5 × 1% = −5%. Thursday's AI-financing scare widened spreads for some tech and data-centre borrowers."
-  },
-  {
-   "l": "DCM",
-   "q": "A credit default swap (CDS) is:",
-   "o": [
-    "An equity derivative",
-    "Insurance-like protection: the buyer pays a periodic premium; the seller compensates if the reference borrower defaults",
-    "A currency swap",
-    "A bond"
-   ],
-   "a": 1,
-   "e": "CDS spreads are a real-time read on default risk. On Thursday, Bloomberg data showed it costs more to insure Oracle's debt than the average junk-bond spread."
-  },
-  {
-   "l": "DCM",
-   "q": "A high-yield bond is 'NC3'. This means:",
-   "o": [
-    "No coupon for 3 years",
-    "Non-callable for 3 years, after which the issuer can redeem at set call premiums",
-    "3-year maturity",
-    "3x leverage"
-   ],
-   "a": 1,
-   "e": "Call protection compensates investors for reinvestment risk. Typical structures are NC3 on a 7- or 8-year bond."
-  },
-  {
-   "l": "Advanced",
-   "q": "Which target is most suitable for an LBO?",
-   "o": [
-    "A high-growth, cash-burning startup",
-    "A mature business with stable cash flows, low capex, strong market position and cost-cutting room",
-    "A company with heavy cyclical capex",
-    "A bank"
-   ],
-   "a": 1,
-   "e": "Stable FCF services debt. Assets that lenders value support borrowing."
-  },
-  {
-   "l": "Advanced",
-   "q": "All else equal, a higher entry multiple in an LBO:",
-   "o": [
-    "Raises IRR",
-    "Lowers IRR, unless the exit multiple also rises",
-    "Has no effect",
-    "Lowers leverage needed"
-   ],
-   "a": 1,
-   "e": "More equity per unit of EBITDA. Sponsors model exit = entry to avoid relying on multiple expansion."
-  },
-  {
-   "l": "Advanced",
-   "q": "A dividend recap in year 2 of an LBO usually:",
-   "o": [
-    "Lowers IRR",
-    "Raises IRR (cash comes back earlier) while MOIC may be similar or lower",
-    "Has no effect",
-    "Reduces debt"
-   ],
-   "a": 1,
-   "e": "Time value: early distributions lift IRR. It also raises leverage and risk, and lenders' appetite depends on the market."
-  },
-  {
-   "l": "Advanced",
-   "q": "Why do LPs push for monitoring and transaction fees to offset management fees?",
-   "o": [
-    "Tax",
-    "Fees charged to portfolio companies are paid out of the LPs' own investment, so offsets (often 100%) prevent the GP being paid twice",
-    "Regulation in India",
-    "They raise IRR for GPs"
-   ],
-   "a": 1,
-   "e": "The ILPA principles recommend a full offset. It is common now."
-  },
-  {
-   "l": "Advanced",
-   "q": "Recycling provisions in a PE fund allow the GP to:",
-   "o": [
-    "Charge extra fees",
-    "Reinvest early proceeds (e.g. from quick exits) up to a limit, so more of the LP commitment ends up invested",
-    "Avoid the hurdle",
-    "Extend the fund forever"
-   ],
-   "a": 1,
-   "e": "This raises total invested capital and potential MOIC. The limit is usually up to around 100–120% of commitments."
-  },
-  {
-   "l": "Advanced",
-   "q": "A NAV loan in private equity is:",
-   "o": [
-    "A loan to an LP",
-    "Fund-level borrowing secured on the portfolio's net asset value, used for liquidity, follow-ons or early distributions",
-    "A mortgage",
-    "A bridge to an IPO"
-   ],
-   "a": 1,
-   "e": "It has grown as exits slowed. LPs worry about adding leverage on top of leveraged portfolio companies."
-  },
-  {
-   "l": "Restructuring",
-   "q": "Under India's Insolvency and Bankruptcy Code, a resolution plan needs approval from:",
-   "o": [
-    "A simple majority of shareholders",
-    "At least 66% of the committee of creditors (by voting share), with resolution targeted within 330 days",
-    "The RBI only",
-    "All creditors unanimously"
-   ],
-   "a": 1,
-   "e": "Financial creditors run the process. In practice timelines often stretch, and haircuts vary widely."
-  },
-  {
-   "l": "Restructuring",
-   "q": "DIP (debtor-in-possession) financing in a US Chapter 11 typically:",
-   "o": [
-    "Ranks last",
-    "Gets super-priority (often priming existing liens) to attract new money into a bankrupt company",
-    "Is equity",
-    "Is illegal"
-   ],
-   "a": 1,
-   "e": "It funds operations during the case. Lenders often use 'roll-ups' to elevate their old claims."
+   "e": "A Phase I asset might carry a 10% probability of approval, Phase III around 50–60%."
   }
  ],
  "brief": {
-  "title": "Overnight: Wall Street's worst day in weeks; inflation, a hawkish Fed and an AI financing scare hit together",
-  "lead": "Good morning. The US had a rough Thursday: the Dow lost almost 1,600 points and the S&P 500 fell about 3%. US inflation came in as expected, but at 3.7% it is too high for a Fed that has just signalled more hikes. Then an AI data-centre project tied to a $45 bn deal paused for lack of financing, which spooked AI stocks. India had already fallen on Thursday and is likely to open under pressure today. Sections 1–10 below hold the full connected picture (verified on 7 December); today's update at the top supersedes them where they differ.",
+  "title": "Week in review: a Fed hike, an AI financing scare and an oil plunge. India ends the week near where it started",
+  "lead": "Good morning, and happy Saturday. Markets are shut until Monday, so this is a week-end wrap. Friday's big story was oil: Brent fell 6% to its lowest close since August. The US House voted to curb the Iran war, and Israel changed prime minister, so traders cut the war-risk premium. That is good news for India's import bill, the rupee and inflation, and Indian stocks bounced on Friday. The connected picture is below; sections 1–10 were verified on 7 December and are superseded on oil.",
   "sections": [
    {
-    "h": "Overnight and today (about 8 am IST, Friday 11 December)",
+    "h": "Week in review (Saturday 12 December)",
     "p": [
-     "**US inflation, November:** headline CPI fell 0.1% on the month, as gasoline dropped 8.6%. The annual rate eased to 3.7% from 4.1% in October. Core CPI rose 0.2% on the month and 2.9% on the year, in line with forecasts. Food (+0.5% m/m) and shelter (+0.4%) are still rising, and energy is up 13.9% from a year ago. So inflation is cooling only because of oil, which gives the Fed little comfort after it signalled two more hikes in 2027. [53][60]",
-     "**Wall Street's worst day in weeks:** the S&P 500 fell 2.91% to 7,046.57, the Dow 3.13% (−1,586.58) to 49,148.59, the Nasdaq 3.03% to 23,334.34 and the Russell 2000 2.99%. Nearly 95% of S&P 500 stocks fell. The S&P is now about 9.9% below its record and down 3.4% this week, and the VIX jumped about 27% to 26.2. Futures price roughly an 80% chance of another hike in January (single source). [54][55][59]",
-     "*The AI financing scare:* Nscale said it is doing a 'managed ramp-down' at its West Virginia data-centre campus while it arranges project financing, expected to close in Q1 2027. The campus underpins Anthropic's roughly $45 bn compute deal. Caterpillar, which is supplying generators, fell about 6%; neocloud stocks fell, and Nvidia neared a 2026 low. Bloomberg data showed insuring Oracle's debt now costs more than the average junk-bond spread. The lesson: AI capex depends on credit markets staying open. Broadcom still rose about 2% after its strong results. [55][56][59]",
-     "*India, Thursday:* the Nifty fell 0.94% (−243.90) to 25,719.45, ending a four-day winning streak, and the Sensex fell 0.80% (−672.68) to 83,839.77. All 16 sectoral indices were red. Reliance (about −3.5%), JSW Steel (−3.3%) and HCL Tech (−2.4%) dragged; IT fell 1.9% after an 8.8% four-day rally. BEL, Grasim and M&M rose. The rupee weakened about 0.15% to roughly 92.67 per dollar (single source). [57][58]",
-     "*Oil:* Brent traded around $89.5–90 on Thursday, set for a weekly loss as supply forecasts outweigh tanker attacks. Settlement not confirmed by two sources. *Today:* expect pressure at the Indian open after the US sell-off. India's November CPI is due on Monday 15 December, the next test for the RBI after its 50 bp hike."
+     "**Friday's big move: oil.** Brent settled down $5.41 (−6%) at $84.77 and WTI down 5.75% at $77.20, both their lowest closes since August. For the week Brent fell 7.5%, its second weekly loss in a row. Two events cut the war-risk premium. The US House voted 213–208 for a resolution to end US involvement in the Iran war unless Congress authorises it (the White House opposes it, and it has no legal force on its own). And Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister, which analysts expect to mean less pressure for new strikes on Iran. A 2.4-million-barrel rise in US crude stocks and demand worries added to the fall. [61][62]",
+     "*Why it matters for India:* India imports more than 85% of its oil, so a $5–6 drop in Brent improves the current account, supports the rupee and eases imported inflation. That gives the RBI more room after its 50 bp hike. Section 10's chain (oil → import bill → rupee → CPI → RBI → G-secs) now runs in India's favour. The risk is that the peace signals fade.",
+     "**India, Friday:** the Sensex rose 765.42 points (+0.91%) to 84,605.19 and the Nifty 202.35 (+0.79%) to 25,921.80, recovering from an early fall to 83,317. Oil-sensitive sectors led: Nifty Auto +1.6%, Financial Services +1.4%, Bank +1.1%. TVS Motor (+3.7%), Tata Motors PV (+3.4%), IndiGo (+2.8%, since jet fuel is its biggest cost), BPCL (+3.1%) and Axis Bank (+3.1%) were among the gainers, while IT (−0.9%) and pharma lagged. The rupee firmed to about 92.35 per dollar (single source). On Thursday, foreign investors bought nearly ₹5,000 crore and domestic funds ₹3,944 crore. [64][65]",
+     "**US, Friday:** a partial rebound after Thursday's rout. The S&P 500 rose 0.28% to 7,066.17 and the Nasdaq 1.09% to 23,587.96, while the Dow slipped 0.31% to 48,993.88. Broadcom and Micron rose more than 6% intraday. The 10-year yield fell to about 4.88%. Nvidia's 10-Q warned that funding constraints at 'neoclouds' (AI cloud start-ups) could slow AI infrastructure sales: the same theme as Nscale's paused data centre. [63][66]",
+     "*The week in one line:* the Fed hiked to 4.00–4.25% and signalled two more hikes in 2027; US CPI stayed at 3.7%; AI stocks were hit by financing doubts but Broadcom showed demand is still strong; oil fell sharply on de-escalation hopes. India ended the week near where it started (Nifty 25,922 versus 25,921 on 7 December).",
+     "*Next week:* India's November CPI (Monday 15 December), the Bank of England decision (a hike is almost fully priced, per one source), and whether the Iran de-escalation holds."
     ]
    },
    {
@@ -521,7 +522,7 @@ window.DAY = {
      "Oil is the root. High crude widens India's import bill and trade deficit, pressures the rupee and feeds inflation. That inflation forced the RBI to hike, which lifts bond yields and hurts rate-sensitive sectors like banks, autos and real estate.",
      "In the US, the same oil shock plus tariffs keeps inflation near 4%, so the Fed is hiking even as jobs stall. Higher US yields normally pull money out of emerging markets and weaken the rupee.",
      "What broke that pattern in November is the AI rotation. Global investors cut exposure to AI-heavy Taiwan, Korea and US tech, and India, which is short on AI hardware but strong on domestic growth (7.9% GDP), became the destination. That inflow supported the rupee and equities and is why the RBI could be aggressive on rates without a currency crisis.",
-     "To sum up: Fed now 4.00–4.25% after the 9 Dec hike; US 10-year near 5%; Brent about $91; RBI repo 6.00% after a 50 bp hike; CPI 6.09%; GDP 7.9%; rupee about 92.5; reserves about $699 billion; Sensex 84,407 and Nifty 25,935 (8 Dec close). The key risks to watch are the Fed decision on 9 December (US time), India's November CPI print in mid-December, and any escalation around Hormuz. Any jump in oil cascades straight into the rupee, bond yields and the RBI's next move."
+     "To sum up: Fed now 4.00–4.25% after the 9 Dec hike; US 10-year about 4.9%; Brent about $85 (after Friday's 6% fall); RBI repo 6.00% after a 50 bp hike; CPI 6.09%; GDP 7.9%; rupee about 92.4; reserves about $699 billion; Sensex 84,605 and Nifty 25,922 (11 Dec close). The key risks to watch are the Fed's 2027 hike path, India's November CPI print in mid-December, and any escalation around Hormuz. Any jump in oil cascades straight into the rupee, bond yields and the RBI's next move."
     ]
    }
   ],
@@ -553,8 +554,8 @@ window.DAY = {
    ],
    [
     "USD/INR",
-    "~92.67",
-    "Close, 10 Dec (−0.15%; single source)"
+    "~92.35",
+    "Close, 11 Dec (single source)"
    ],
    [
     "Forex reserves",
@@ -573,18 +574,18 @@ window.DAY = {
    ],
    [
     "US 10Y",
-    "~4.93%",
-    "Close, 10 Dec"
+    "~4.88%",
+    "11 Dec"
    ],
    [
     "Brent",
-    "~$89.5–90",
-    "10 Dec (settle unconfirmed)"
+    "$84.77",
+    "Settle, 11 Dec (−6%; lowest since Aug); WTI $77.20"
    ],
    [
     "Sensex / Nifty",
-    "83,840 / 25,719",
-    "Close, 10 Dec (−0.80% / −0.94%)"
+    "84,605 / 25,922",
+    "Close, 11 Dec (+0.91% / +0.79%)"
    ],
    [
     "Next big events",
@@ -597,9 +598,9 @@ window.DAY = {
     "Headline −0.1% m/m"
    ],
    [
-    "S&P 500 / Nasdaq (Thu close)",
-    "7,047 / 23,334",
-    "−2.91% / −3.03%"
+    "S&P 500 / Nasdaq (Fri close)",
+    "7,066 / 23,588",
+    "+0.28% / +1.09%"
    ]
   ],
   "repoPath": [
@@ -886,162 +887,187 @@ window.DAY = {
    [
     "Yahoo Finance: November CPI, inflation sticks at 3.7%",
     "https://finance.yahoo.com/economy/articles/november-cpi-inflation-sticks-3-164318033.html"
+   ],
+   [
+    "Nation Thailand: Brent falls 6% on 11 Dec",
+    "https://www.nationthailand.com/news/world/40074539"
+   ],
+   [
+    "Euronext (Reuters): Oil falls on House vote, Netanyahu departure",
+    "https://live.euronext.com/en/financial-news/oil-falls-us-house-vote-curb-iran-war-netanyahu-departure"
+   ],
+   [
+    "VistaP Global: Weekly market summary, 11 Dec 2026",
+    "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/"
+   ],
+   [
+    "The Library Estate (PTI): India closing report, 11 Dec 2026",
+    "https://thelibraryestate.com/india-markets-closing-report-sensex-surges-765-points-to-84605-as-a-crude-slide-fuels-an-auto-and-bank-rebound-dec-11-2026/"
+   ],
+   [
+    "HDFC Sky: Market close report, 11 Dec 2026",
+    "https://hdfcsky.com/news/market-close-report-today-december-11-2026-sensex-nifty-stage-strong-recovery-amid-ai-rotation-oil-slide"
+   ],
+   [
+    "Eurasia Business News: Wall Street rebounds, 11 Dec 2026",
+    "https://eurasiabusinessnews.com/2026/12/11/stock-market-today-december-11-wall-street-rebounds-after-the-years-broadest-selloff-gold-at-3726/"
    ]
   ],
   "chain": [
-   "Oil ~$90 (Iran war)",
+   "Oil ~$85 (de-escalation hopes)",
    "Import bill ↑ CAD ↑",
    "Rupee pressure",
    "CPI 6.09%",
    "RBI repo 6.00%",
    "G-sec ~7.31%",
    "Equities: FPI rotation"
-  ]
+  ],
+  "chainNote": "Oil fell 7.5% this week, so the chain now eases pressure on the rupee, CPI and yields"
  },
  "mk": [
   {
    "l": "Markets",
-   "q": "US November CPI (year on year) was:",
+   "q": "Where did Brent settle on Friday 11 December?",
    "o": [
-    "4.1%",
-    "3.7% (core 2.9%)",
-    "2.0%",
-    "5%"
+    "$90.18",
+    "$84.77 (−6%), lowest close since August",
+    "$77.20",
+    "$96.55"
    ],
    "a": 1,
-   "e": "Down from 4.1% in October, but almost entirely because gasoline fell 8.6%. Core rose 0.2% on the month."
+   "e": "$77.20 was WTI. $90.18 was Thursday's settle. Brent fell 7.5% over the week."
   },
   {
    "l": "Markets",
-   "q": "Why didn't a falling headline CPI calm markets?",
+   "q": "Which two events cut the oil war-risk premium on Friday?",
    "o": [
-    "It rose",
-    "The drop came from volatile energy; food and shelter kept rising, and 3.7% is still far above the 2% target, right after a hawkish Fed",
-    "CPI was delayed",
-    "The Fed cut rates"
+    "An OPEC cut and a Fed cut",
+    "A US House vote (213–208) to curb the Iran war, and Gadi Eisenkot replacing Netanyahu as Israel's PM",
+    "A China stimulus",
+    "A hurricane"
    ],
    "a": 1,
-   "e": "Markets look through energy to core and services. Energy is still up 13.9% from a year ago."
+   "e": "The House resolution has no legal force on its own and the White House opposes it, so the de-escalation is fragile."
   },
   {
    "l": "Markets",
-   "q": "How much did the S&P 500 fall on 10 December?",
+   "q": "Why is a $5–6 fall in Brent good for India?",
    "o": [
-    "0.3%",
-    "2.91% (to 7,046.57)",
-    "10%",
-    "It rose"
+    "India exports oil",
+    "India imports more than 85% of its crude, so lower oil cuts the import bill and current account deficit, and eases the rupee and inflation",
+    "It raises taxes",
+    "It has no effect"
    ],
    "a": 1,
-   "e": "The Dow fell 1,586.58 points (−3.13%) and the Nasdaq 3.03%. About 95% of S&P stocks declined."
+   "e": "It's the chain in section 10 running in reverse. Oil-sensitive stocks (OMCs, airlines, autos, paints) gain."
   },
   {
    "l": "Markets",
-   "q": "What triggered the AI-stock sell-off on 10 December?",
+   "q": "Sensex and Nifty on Friday 11 December:",
    "o": [
-    "Nvidia results",
-    "Nscale pausing its West Virginia data-centre build (linked to a $45 bn Anthropic deal) while it seeks project financing",
-    "A chip export ban",
-    "Broadcom's guidance"
-   ],
-   "a": 1,
-   "e": "It raised doubts about how AI capex will be funded. Caterpillar (generator supplier) fell about 6%."
-  },
-  {
-   "l": "Markets",
-   "q": "What does a VIX jump from about 21 to 26 signal?",
-   "o": [
-    "Lower volatility expected",
-    "Higher expected S&P 500 volatility over the next 30 days (more fear and option demand)",
-    "Higher bond yields",
-    "A weaker dollar"
-   ],
-   "a": 1,
-   "e": "The VIX is derived from S&P 500 option prices. Above 25–30 usually marks stressed markets."
-  },
-  {
-   "l": "Markets",
-   "q": "The cost of insuring Oracle's debt (CDS) exceeding the average junk-bond spread suggests:",
-   "o": [
-    "Oracle is AAA",
-    "Markets see rising credit risk from Oracle's heavy, debt-funded AI build-out",
-    "Oil is rising",
-    "Rates will be cut"
-   ],
-   "a": 1,
-   "e": "Credit markets often flag stress before equity markets. Watch CDS and bond spreads."
-  },
-  {
-   "l": "Markets",
-   "q": "Nifty and Sensex on 10 December:",
-   "o": [
-    "Rose 1%",
-    "Nifty −0.94% to 25,719; Sensex −0.80% to 83,840; all sectors red",
+    "Fell 1%",
+    "Sensex +765 to 84,605; Nifty +202 to 25,922",
     "Flat",
-    "Nifty −5%"
+    "Nifty fell to 25,000"
    ],
    "a": 1,
-   "e": "It snapped a four-day winning streak after the hawkish Fed. Reliance and IT dragged."
+   "e": "A recovery from an early dip to 83,317 on the Sensex, led by autos and banks."
   },
   {
    "l": "Markets",
-   "q": "Nifty IT fell 1.9% on 10 December after rising how much over the previous four sessions?",
+   "q": "Why did IndiGo and BPCL rise on Friday?",
    "o": [
-    "1%",
-    "About 8.8%",
-    "20%",
-    "0%"
+    "Results",
+    "Lower crude helps both: jet fuel is IndiGo's largest cost, and OMC marketing margins improve when crude falls",
+    "Index inclusion",
+    "A merger"
    ],
    "a": 1,
-   "e": "Profit-taking after a sharp rally. AI headlines move Indian IT in both directions."
+   "e": "Upstream producers like ONGC lose from lower oil, so the same news moves oil stocks in opposite directions."
   },
   {
    "l": "Markets",
-   "q": "Which falling US index measures small caps?",
+   "q": "Which Indian sector lagged on Friday?",
    "o": [
-    "Dow",
-    "Russell 2000 (−2.99%)",
-    "Nasdaq 100",
-    "S&P 500"
+    "Auto",
+    "IT (−0.9%) and pharma",
+    "Banks",
+    "Realty"
    ],
    "a": 1,
-   "e": "Small caps are more sensitive to rates, because more of their debt is floating-rate."
+   "e": "Money rotated from AI-linked and defensive names into rate- and oil-sensitive cyclicals."
   },
   {
    "l": "Markets",
-   "q": "After CPI and the Fed, futures priced roughly what chance of another hike in January?",
+   "q": "On Thursday, foreign investors were:",
    "o": [
-    "0%",
-    "About 80% (single source)",
-    "10%",
-    "100% cut"
+    "Big sellers",
+    "Buyers of nearly ₹5,000 crore (domestic funds ₹3,944 crore)",
+    "Absent",
+    "Sellers of ₹50,000 crore"
    ],
    "a": 1,
-   "e": "Markets now expect the Fed to keep hiking into 2027, in line with the new dots."
+   "e": "Despite the US sell-off, India continued to draw foreign money as a 'non-AI' market."
   },
   {
    "l": "Markets",
-   "q": "Gasoline fell 8.6% in November, yet energy CPI is up 13.9% year on year. Why both?",
+   "q": "How did US indices end Friday?",
    "o": [
-    "Data error",
-    "Month-on-month falls can follow a big earlier spike: prices are lower than October but still far above a year ago (the Iran war shock)",
-    "Tax changes",
-    "Seasonal adjustment only"
+    "All fell 3%",
+    "S&P 500 +0.28%, Nasdaq +1.09%, Dow −0.31%",
+    "All rose 3%",
+    "Closed"
    ],
    "a": 1,
-   "e": "Always separate m/m momentum from y/y base effects."
+   "e": "A partial bounce led by chips (Broadcom, Micron). The S&P is still near 10% below its record."
   },
   {
    "l": "Markets",
-   "q": "For India, the main channel from a US sell-off and a firmer dollar is usually:",
+   "q": "What did Nvidia's 10-Q warn about 'neoclouds'?",
    "o": [
-    "Higher exports",
-    "Foreign outflows and rupee weakness, which also make the RBI more cautious",
-    "Lower inflation",
-    "Higher GDP"
+    "They are buying fewer cars",
+    "Funding constraints at neoclouds (AI cloud start-ups) could slow AI infrastructure and sales growth",
+    "They are merging",
+    "Nothing"
    ],
    "a": 1,
-   "e": "The rupee eased to about 92.67 on Thursday. India's November CPI on 15 December is the next domestic test."
+   "e": "It's the same theme as Nscale's paused data centre: AI capex depends on credit markets."
+  },
+  {
+   "l": "Markets",
+   "q": "Net over the week of 7–11 December, the Nifty:",
+   "o": [
+    "Fell 5%",
+    "Ended almost unchanged (25,922 vs 25,921 on 7 Dec)",
+    "Rose 5%",
+    "Hit a record"
+   ],
+   "a": 1,
+   "e": "There were big swings inside the week: a four-day rally, a 0.94% drop on Thursday, and Friday's rebound."
+  },
+  {
+   "l": "Markets",
+   "q": "Lower oil and a softer US 10-year yield (about 4.88%) together are likely to:",
+   "o": [
+    "Raise India's bond yields",
+    "Ease pressure on Indian G-sec yields and the rupee, reducing the need for further RBI hikes",
+    "Force the RBI to hike 100 bp",
+    "Have no effect"
+   ],
+   "a": 1,
+   "e": "India's November CPI on 15 December is the next test."
+  },
+  {
+   "l": "Markets",
+   "q": "What is the 'war-risk premium' in oil?",
+   "o": [
+    "A tax",
+    "The extra price traders pay for the risk of supply disruption (e.g. Hormuz), which shrinks when conflict risk falls",
+    "Shipping insurance only",
+    "OPEC's quota"
+   ],
+   "a": 1,
+   "e": "It explains why oil can fall sharply on political news even though physical supply hasn't changed yet."
   }
  ],
  "stocks": [
@@ -1091,7 +1117,7 @@ window.DAY = {
     "Market share slipped to 15.1% in Q2 from 17.2% a year ago, and to 14.65% in November: demand is ahead of capacity.",
     "AURIC (Maharashtra) plant Phase 1 due in Q4 FY27 with 42,000 units/month, taking total capacity to about 77,000/month.",
     "Stock more than tripled in a year: about ₹1,822 in late November (all-time high ₹1,840 on 4 Nov), market cap about ₹72,300 cr.",
-    "Macro (10 Dec): Nifty Auto fell with the market (all 16 sectors red); the rupee eased to ~92.67. A firm dollar raises imported battery-cell costs for EV makers."
+    "Macro (11 Dec): Brent fell 6% to $84.77. Cheaper petrol slightly narrows the running-cost advantage of EVs over petrol scooters, but it lifts consumer sentiment and the rupee (cheaper imported cells)."
    ],
    "pitch": [
     "What it does: a Bengaluru-based premium electric scooter and motorcycle maker. It designs its own vehicles, battery packs and software (AtherStack), runs the Ather Grid fast-charging network, and manufactures in Hosur. Products include the Rizta family scooter and the 450 performance series. It listed in May 2025.",
@@ -1140,7 +1166,8 @@ window.DAY = {
     "EBITDA margin 19.51% (vs 17.94%); PAT ₹190 cr (vs ₹133 cr).",
     "Kajaria raised prices about 12–13% while Morbi raised 35–40% cumulatively since February, narrowing the price gap from about 40% to 20–25%.",
     "Own capacity about 88 MSM going to about 110 MSM; Srikalahasti expansion raised to 12.5 MSM by June 2027.",
-    "Guidance: double-digit volume growth for the next two quarters; exit margins around 19.5%."
+    "Guidance: double-digit volume growth for the next two quarters; exit margins around 19.5%.",
+    "Macro (11 Dec): Brent's fall helps tile makers, since gas and fuel are big kiln and freight costs. Morbi players, on spot gas, feel it fastest."
    ],
    "pitch": [
     "What it does: India's largest ceramic and vitrified tile maker, with bathware (sanitaryware and faucets) and adhesives. It has about 1,800 dealers, about 450 of them exclusive.",
@@ -1214,7 +1241,7 @@ window.DAY = {
    "industry": "Automatic test equipment (ATE) tests chips before they ship. Teradyne's own target model raises the ATE market from about $9 bn to $12–14 bn, growing faster than overall semiconductor capex (ATE was about 8% of semi capex in Jan–Aug 2026). AI accelerators and HBM memory need much longer, more complex test times, which drives demand. The main rival is Advantest (Japan).",
    "share": null,
    "news": [
-    "10 Dec: AI stocks sold off after Nscale paused its West Virginia data-centre build (behind Anthropic's ~$45 bn compute deal) pending financing, and Nvidia neared a 2026 low. Expect semiconductor-test names like TER to trade with this sentiment. 9 Dec: Broadcom's AI revenue of $22.3 bn (+245%) and $26 bn guide is a positive read-across for test demand. No verified TER close is available for 10 Dec.",
+    "This week: AI stocks were hit on 10 Dec when Nscale paused its West Virginia data centre (behind Anthropic's ~$45 bn deal), and Nvidia's 10-Q warned that neocloud funding limits could slow AI infrastructure sales. On 11 Dec chips bounced, with Broadcom and Micron up more than 6% intraday. Broadcom's AI revenue (+245%, $26 bn guide) supports test demand. No verified TER close is available.",
     "Q3 2026 (28 Oct): revenue $1,306 M (+70% YoY); Semiconductor Test $1,072 M (+77%); Product Test $138 M; Robotics $96 M.",
     "Non-GAAP gross margin 59.1%, operating margin 31.6%, EPS $2.29 (+169%); free cash flow $227 M.",
     "Q4 guide: revenue $1.25–1.35 bn, EPS $1.95–2.25. FY26 is about $5.2 bn revenue (>60% growth) and about $9.41 EPS at the midpoint.",
@@ -1296,12 +1323,12 @@ window.DAY = {
    ],
    "shareNote": "Electric two-wheeler registration share, November 2026 (Vahan, via Entrackr). TVS leads EVs.",
    "news": [
+    "11 Dec: TVS was among the top Sensex/Nifty-universe gainers, up 3.7% to about ₹4,480 (PTI via The Library), as autos led a rally on lower crude (Nifty Auto +1.6%).",
     "November 2026 sales: 581,063 units (+12% YoY); domestic 2W 400,526 (+10%); EV 2W 58,950 (+54%); exports 172,522 (+16%); 3W 25,953 (+20%).",
     "Q2 FY27 (28 Oct): revenue ₹17,103 cr (+44%), EBITDA ₹2,219 cr (13.0% margin, +30 bp), PAT ₹1,377 cr (+52%); volumes 1.9 million (+27%).",
     "Outgrowing the industry: domestic ICE 2W +16% vs industry +10%; EV 2W +129% vs +84%; 3W +47% vs +26%.",
     "Demerging TVS Credit (consumer finance) into a separately listed company, shareholders getting shares pro rata, appointed date July 2027 (8–10 months, subject to NCLT).",
-    "One broker (Mata Securities, 27 Nov) has a BUY with a ₹5,550 target (49x FY28E EPS of ₹113.37) against a then price of about ₹4,550. Single source; check live price.",
-    "Macro (10 Dec): Nifty Auto fell with the market (all 16 sectors red); the rupee eased to ~92.67. A firm dollar raises imported battery-cell costs for EV makers."
+    "One broker (Mata Securities, 27 Nov) has a BUY with a ₹5,550 target (49x FY28E EPS of ₹113.37) against a then price of about ₹4,550. Single source; check live price."
    ],
    "pitch": [
     "What it does: India's third-largest two-wheeler maker and the leader in electric two-wheelers (iQube), plus motorcycles (Apache, Raider), scooters (Jupiter, Ntorq), three-wheelers, a big export business and the Norton premium brand.",
@@ -1326,130 +1353,134 @@ window.DAY = {
     [
      "Entrackr: November E2W shares",
      "https://entrackr.com/news/ola-electric-drops-out-of-top-five-in-november-ev-sales-12855187"
+    ],
+    [
+     "The Library Estate (PTI): India closing report, 11 Dec",
+     "https://thelibraryestate.com/india-markets-closing-report-sensex-surges-765-points-to-84605-as-a-crude-slide-fuels-an-auto-and-bank-rebound-dec-11-2026/"
     ]
    ]
   }
  ],
  "sk": [
   {
-   "s": "teradyne",
-   "q": "How does an AI data-centre financing scare reach Teradyne?",
+   "s": "tvs",
+   "q": "How did TVS Motor shares move on 11 December?",
+   "o": [
+    "−3.7%",
+    "+3.7% to about ₹4,480",
+    "Flat",
+    "+20%"
+   ],
+   "a": 1,
+   "e": "Autos led the oil-driven rally. Single source for the price; check live quotes."
+  },
+  {
+   "s": "tvs",
+   "q": "How does a lower oil price help two-wheeler makers like TVS?",
    "o": [
     "It doesn't",
-    "Fewer or delayed data centres could mean fewer AI chips ordered, and so less chip testing; the stock trades on that sentiment",
-    "Teradyne builds data centres",
-    "Through oil prices"
+    "Cheaper fuel lifts rural and commuter demand, and lower commodity and logistics costs help margins",
+    "It raises EV subsidies",
+    "It cuts exports"
    ],
    "a": 1,
-   "e": "Counterpoint for a pitch: Broadcom just guided AI revenue up to $26 bn next quarter, so demand is still growing."
-  },
-  {
-   "s": "teradyne",
-   "q": "Teradyne's Q3 2026 non-GAAP operating margin was:",
-   "o": [
-    "10%",
-    "31.6%",
-    "59.1%",
-    "5%"
-   ],
-   "a": 1,
-   "e": "59.1% was the gross margin. EPS was $2.29 (+169%)."
-  },
-  {
-   "s": "teradyne",
-   "q": "Teradyne's Robotics segment revenue in Q3 2026 was:",
-   "o": [
-    "$1,072 M",
-    "$96 M",
-    "$138 M",
-    "$500 M"
-   ],
-   "a": 1,
-   "e": "Robotics (Universal Robots, MiR) is small versus Semiconductor Test ($1,072 M). Product Test was $138 M."
+   "e": "It also eases inflation and rates, which matter for vehicle financing (TVS Credit)."
   },
   {
    "s": "ather",
-   "q": "Ather's Q2 FY27 revenue was:",
+   "q": "Which is a counter-effect of cheaper petrol for an EV maker?",
    "o": [
-    "₹1,464 cr (+63%)",
-    "₹17,103 cr",
-    "₹399 cr",
-    "₹1,468 cr"
+    "Higher battery costs",
+    "It narrows the running-cost gap between EVs and petrol scooters, weakening one argument for switching",
+    "Lower demand for scooters overall",
+    "Higher GST"
    ],
-   "a": 0,
-   "e": "₹17,103 cr is TVS, ₹399 cr is Varmora, ₹1,468 cr is Kajaria. Watch the near-identical Ather and Kajaria numbers."
+   "a": 1,
+   "e": "For a balanced pitch, the bigger EV drivers are total cost of ownership, product quality and charging infrastructure."
   },
   {
    "s": "ather",
-   "q": "Ather's Q2 wholesale volume was:",
+   "q": "Ather's stock gain over the past year (to 8 Dec) was about:",
    "o": [
-    "58,950",
-    "93,211 (+42%)",
-    "581,063",
-    "223,556"
+    "20%",
+    "About 199%",
+    "−50%",
+    "500%"
    ],
    "a": 1,
-   "e": "Registrations were 92,589 (+60%). 223,556 was total November E2W industry registrations."
-  },
-  {
-   "s": "tvs",
-   "q": "When is TVS Credit's demerger expected to take effect?",
-   "o": [
-    "Already done",
-    "Appointed date July 2027, subject to NCLT (8–10 months)",
-    "Never",
-    "2030"
-   ],
-   "a": 1,
-   "e": "Shareholders receive TVS Credit shares pro rata: a spin-off."
-  },
-  {
-   "s": "tvs",
-   "q": "TVS's November domestic two-wheeler sales grew by:",
-   "o": [
-    "54%",
-    "10% (to 400,526)",
-    "129%",
-    "20%"
-   ],
-   "a": 1,
-   "e": "EV 2W grew 54% and 3W 20%."
+   "e": "So valuation is the key debate. Use the 5-point pitch to justify (or challenge) it with growth and profitability."
   },
   {
    "s": "kajaria",
-   "q": "Kajaria's guidance for the next two quarters is:",
+   "q": "Why does lower energy cost matter for tile makers?",
    "o": [
-    "Volume decline",
-    "Double-digit volume growth with exit margins around 19.5%",
-    "No guidance",
-    "Price cuts of 30%"
+    "It doesn't",
+    "Gas and fuel for kilns and freight are major costs; Morbi's smaller players buy gas at spot prices, so they are hit hardest when gas is dear and helped fastest when it falls",
+    "Tiles use no energy",
+    "Only for exports"
    ],
    "a": 1,
-   "e": "Q2 tile volume grew 10%."
+   "e": "Morbi's price hikes of 35–40% this year were partly cost-driven, and that's what narrowed the gap to Kajaria."
+  },
+  {
+   "s": "kajaria",
+   "q": "Kajaria's Q2 FY27 revenue growth was:",
+   "o": [
+    "+10%",
+    "+24% (to ₹1,468 cr)",
+    "+63%",
+    "−5%"
+   ],
+   "a": 1,
+   "e": "Tile volume grew 10%, and the rest came from price increases."
   },
   {
    "s": "varmora",
-   "q": "What share of Varmora's H1 FY27 revenue came from GVT and technical products?",
+   "q": "What makes Varmora's Tezpur plant strategic?",
    "o": [
-    "20%",
-    "87%",
+    "Cheapest gas",
+    "It's the first major tile plant in Northeast India, close to that market, which saves freight on heavy tiles",
+    "It's an export unit",
+    "It makes cement"
+   ],
+   "a": 1,
+   "e": "Freight is a meaningful share of the landed cost of heavy tiles, so proximity is a real edge."
+  },
+  {
+   "s": "teradyne",
+   "q": "What did Nvidia's 10-Q warn that matters for Teradyne?",
+   "o": [
+    "Lower gaming sales",
+    "Funding constraints at neoclouds could slow AI infrastructure sales, which could slow chip volumes and test demand",
+    "Higher dividends",
+    "A merger"
+   ],
+   "a": 1,
+   "e": "It's a key bear-case risk. The bull case: Broadcom's AI revenue is still accelerating."
+  },
+  {
+   "s": "teradyne",
+   "q": "What is the Semiconductor Test share of Teradyne's Q3 revenue ($1,072 M of $1,306 M)?",
+   "o": [
     "50%",
+    "About 82%",
+    "20%",
     "100%"
    ],
    "a": 1,
-   "e": "Glazed vitrified tiles are higher value than ceramic wall tiles, which supports margins."
+   "e": "Product Test (8%) and Robotics (7%) make up the rest."
   },
   {
-   "s": "varmora",
-   "q": "Varmora's IPO subscription was:",
+   "s": "teradyne",
+   "q": "Teradyne's Q3 2026 free cash flow was:",
    "o": [
-    "50x",
-    "1.60x",
-    "0.9x (undersubscribed)",
-    "10x"
+    "$2.29 bn",
+    "$227 M",
+    "$96 M",
+    "$1.3 bn"
    ],
    "a": 1,
-   "e": "Modest demand, and it listed only 4.7% above the issue price of ₹148."
+   "e": "$2.29 was non-GAAP EPS. $96 M was Robotics revenue."
   }
  ]
 };
