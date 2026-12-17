@@ -68,6 +68,10 @@ ul.news li{margin:0 0 6px}
 .note{font-size:14px;font-style:italic}
 .jump{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
 .jump a{border:1px solid var(--line);border-radius:999px;padding:8px 14px;text-decoration:none}
+.read{border:1px solid #fff;border-radius:14px;padding:16px 20px;margin:16px 0}
+.read .rs{font-size:15px;margin:0}.read h3{margin:6px 0 8px;font-size:24px}.read h3 a{color:#fff}
+.read h4{font-family:var(--hd);font-size:18px;margin:16px 0 4px}.read p,.read li{max-width:76ch}.read .gist{font-size:18px;border-left:4px solid #fff;padding-left:12px}
+#rfil button{font:inherit;color:#fff;background:#000;border:1px solid #fff;border-radius:999px;min-height:40px;padding:4px 14px;cursor:pointer}#rfil button[aria-pressed="true"]{background:#fff;color:#000;font-weight:bold}
 .search{border:2px solid #fff;border-radius:14px;padding:16px;margin:14px 0}
 .srow{display:flex;gap:8px;margin-top:8px}.srow input{flex:1;font:inherit;font-size:17px;color:#fff;background:#000;border:1px solid #888;border-radius:10px;padding:10px 12px;min-height:44px}
 .srow input:focus{outline:3px solid #fff;outline-offset:1px}
@@ -165,6 +169,10 @@ footer{color:var(--dim);font-size:14px;border-top:1px solid var(--line);padding:
   <div class="fig"><svg id="fed" viewBox="0 0 440 240" role="img" aria-label="US Fed funds midpoint path"></svg></div>
  </div>
  <div class="brief" id="brief"></div>
+ <h2>Deep reads: <i>The Economist</i> · <i>FT</i> · Goldman Sachs</h2>
+ <p class="note" id="rnote"></p>
+ <div class="jump" id="rfil"></div>
+ <div id="reads"></div>
  <h2>Revise: markets MCQs</h2>
  <div class="bar"><span class="score" id="s-mk"></span><button class="btn" data-reset="mk">Reset this tab</button></div>
  <div id="q-mk"></div>
@@ -208,11 +216,11 @@ const LS={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}
 const lib=()=>D.library||D.stocks||[];
 const norm=s=>String(s||"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
 function findProfile(q){const n=norm(q);if(!n)return null;return lib().find(p=>[p.id,p.name,...(p.aliases||[])].some(a=>norm(a)===n))||null}
-function getT(){let t=LS.get("fd-tracked",null);if(!Array.isArray(t))t=(D.tracked||[]).map(id=>({id}));
+function getT(){let t=LS.get("fd-tracked-v2",null);if(!Array.isArray(t))t=(D.tracked||[]).map(id=>({id}));
  /* a requested stock whose profile has now arrived becomes a normal entry */
  t=t.map(e=>{if(e.id)return e;const p=findProfile(e.name);return p?{id:p.id}:e});
  const seen=new Set();return t.filter(e=>{const k=e.id||("n:"+norm(e.name));if(seen.has(k))return false;seen.add(k);return true})}
-function setT(t){LS.set("fd-tracked",t)}
+function setT(t){LS.set("fd-tracked-v2",t)}
 const isTracked=id=>getT().some(e=>e.id===id);
 const reqUrl=name=>`${REPO}/issues/new?title=${encodeURIComponent("Add stock: "+name)}&body=${encodeURIComponent("Please add a stock pitch profile for "+name+" to the daily edition.")}`;
 
@@ -251,14 +259,27 @@ function renderMarkets(){const B=D.brief||{sections:[],facts:[],sources:[]};
   if(i<steps.length-1){const x2=(i+1)*w+w/2,y2=(i+1)%2?150:70,dx=x2-x,dy=y2-y,L=Math.hypot(dx,dy);g+=`<line x1="${x+dx/L*54}" y1="${y+dy/L*54}" x2="${x2-dx/L*56}" y2="${y2-dy/L*56}" stroke="#fff" stroke-width="2" marker-end="url(#ar2)"/>`}});
  g+=`<text x="450" y="222" fill="#fff" font-size="14" font-style="italic">${esc(B.chainNote||"Fed hiking and UST 10Y ~5% add pressure on the same chain")}</text>`;$("chain").innerHTML=g;
  stepChart("repo",B.repoPath||[],"RBI repo rate (%)",5.0,7.0);stepChart("fed",B.fedPath||[],"Fed funds, range midpoint (%)",3.0,4.5);
- renderQuiz("mk",D.mk||[])}
+ renderReads();renderQuiz("mk",D.mk||[])}
+let RF="All";
+function renderReads(){const R=D.reads||[],srcs=["All",...new Set(R.map(r=>r.src))];
+ $("rnote").innerHTML=cite(D.readsNote||"");
+ $("rfil").innerHTML=R.length>1?srcs.map(x=>`<button data-rf="${esc(x)}" aria-pressed="${x===RF}">${esc(x)}${x==="All"?"":" ("+R.filter(r=>r.src===x).length+")"}</button>`).join(""):"";
+ const L=(a,h)=>a&&a.length?`<h4>${h}</h4><ul class="news">${a.map(x=>`<li>${cite(x)}</li>`).join("")}</ul>`:"";
+ const P=(a,h)=>a&&a.length?`<h4>${h}</h4>${a.map(x=>`<p>${cite(x)}</p>`).join("")}`:"";
+ const href=u=>/^https:\/\//.test(u||"")?esc(u):"#";
+ $("reads").innerHTML=R.filter(r=>RF==="All"||r.src===RF).map(r=>`<article class="read"><p class="rs"><b>${esc(r.src)}</b> · <i>${esc(r.kind||"")}</i> · ${esc(r.date||"")}${r.by?" · "+esc(r.by):""}</p>
+ <h3><a href="${href(r.url)}">${esc(r.title)}</a></h3><p class="gist">${cite(r.gist||"")}</p>
+ ${L(r.points,"What it says")}${P(r.analysis,"Our analysis <i>(ours, not the publication's)</i>")}${L(r.india,"Why it matters for India and for your interviews")}
+ ${r.line?`<p><b>Say it in one line:</b> <i>${cite(r.line)}</i></p>`:""}
+ <p class="note">Read via: ${(r.via||[]).map(v=>`<a href="${href(v[1])}">${esc(v[0])}</a>`).join(" · ")}${r.check?" · "+cite(r.check):""}</p></article>`).join("")||`<p class="note">No deep reads in this edition.</p>`}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-rf]");if(b){RF=b.dataset.rf;renderReads()}});
 
 /* stocks tab */
 function card(s,opts){const mx=s.share?Math.max(...s.share.map(r=>r[1])):1;const tr=isTracked(s.id);
  return `<article class="stock" id="st-${esc(s.id)}"><div class="shead"><div>${icons[s.id]||genIcon(s.name)}</div><div><h2>${esc(s.name)}</h2><p class="tagl"><i>${esc(s.tag)}</i></p></div><div>${tr?`<button class="xbtn" data-untrack="${esc(s.id)}" title="Remove from tracked list" aria-label="Remove ${esc(s.name)}">×</button>`:`<button class="star" data-track="${esc(s.id)}">☆ Track</button>`}</div></div>
  <h3>Industry size and growth</h3><p>${esc(s.industry)}</p>
  ${s.share?`<div>${s.share.map(r=>`<div class="hrow"><span>${esc(r[0])}</span><div class="tr"><div class="fl${String(r[0]).startsWith(s.name)?" me":""}" style="width:${(r[1]/mx*100).toFixed(1)}%"></div></div><span class="pc">${(+r[1]).toFixed(2)}%</span></div>`).join("")}<p class="note">${esc(s.shareNote||"")}</p></div>`:""}
- <h3>Latest news and numbers</h3><ul class="news">${(s.news||[]).map(n=>`<li>${esc(n)}</li>`).join("")}</ul>
+ <h3>Latest news and numbers</h3><ul class="news">${(s.news||[]).map(n=>`<li>${cite(n)}</li>`).join("")}</ul>
  <h3>The 5-point pitch</h3><ol class="pitch">${(s.pitch||[]).map((p,i)=>`<li><b>${["What it does","Financials","Why it beats rivals","Long-term trend","Next 5–10 years"][i]||""}.</b> ${esc(String(p).replace(/^[^:]{0,40}:\s*/,""))}</li>`).join("")}</ol>
  <p class="note">Sources: ${(s.src||[]).map(x=>`<a href="${/^https:\/\//.test(x[1])?esc(x[1]):"#"}">${esc(x[0])}</a>`).join(" · ")}${s.asof?` · profile as of ${esc(s.asof)}`:""}</p></article>`}
 function pendingCard(e){return `<article class="stock"><div class="shead"><div>${genIcon(e.name)}</div><div><h2>${esc(e.name)}</h2><p class="tagl"><i>Profile requested, not in the library yet</i></p></div><div><button class="xbtn" data-unname="${esc(e.name)}" aria-label="Remove ${esc(e.name)}">×</button></div></div>
